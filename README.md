@@ -2,7 +2,7 @@
 
 Replay authorized and denied agent tool calls against an explicit enforcement boundary, including open spending commitments.
 
-Status: P0/P1/P2 have scoped evidence; P3 integration and P4 AI comparison are deferred with explicit gates. Storage reliability has a separate synthetic profile and tests. This is an educational conformance harness, not a wallet, a security audit, or production protection.
+Status: version0.2 adds real CMP-02/CMP-06 consumer integration and local AI evaluation; see [current delivery, recovery and reproduction](docs/delivery-0.2.md). Earlier deferrals below are historical roadmap context superseded by that delivery. This is an educational conformance harness, not a wallet, a security audit, or production protection.
 
 ## Run offline
 

@@ -74,7 +74,8 @@ class Store:
     @staticmethod
     def _totals(db):
         totals = dict(db.execute("SELECT state, COALESCE(SUM(amount),0) FROM requests GROUP BY state"))
-        return dict(spent=totals.get("CONSUMED", 0), reserved=totals.get("HELD", 0))
+        refunded = db.execute('SELECT COALESCE(SUM(amount),0) FROM consumer_refunds').fetchone()[0] if db.execute("SELECT 1 FROM sqlite_master WHERE name='consumer_refunds'").fetchone() else 0
+        return dict(spent=totals.get("CONSUMED", 0)-refunded, reserved=totals.get("HELD", 0))
 
     def reserve(self, request, *, now, worker="worker-A", crash_at=None):
         reason = shape_reason(request)

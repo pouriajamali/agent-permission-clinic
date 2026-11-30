@@ -1,0 +1,179 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:pouriajamali:cmp02:budget-receipt:1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "profile",
+    "version",
+    "storeId",
+    "requestId",
+    "requestDigest",
+    "reservationId",
+    "bindingDigest",
+    "operation",
+    "unit",
+    "scale",
+    "status",
+    "code",
+    "requestAmountMinor",
+    "effectAmountMinor",
+    "chargeRequestId",
+    "nativeRequestId",
+    "quotaAtDecision",
+    "nativeReceipt",
+    "nativeReceiptSha256",
+    "nativeSequence"
+  ],
+  "properties": {
+    "schema": {
+      "const": "cmp02-budget-receipt-v1"
+    },
+    "profile": {
+      "const": "lab-budget-recovery-v1"
+    },
+    "version": {
+      "const": "1.0"
+    },
+    "storeId": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{32}$",
+      "minLength": 32,
+      "maxLength": 32
+    },
+    "requestId": {
+      "type": "string"
+    },
+    "requestDigest": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$",
+      "minLength": 64,
+      "maxLength": 64
+    },
+    "reservationId": {
+      "type": "string"
+    },
+    "bindingDigest": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$",
+      "minLength": 64,
+      "maxLength": 64
+    },
+    "operation": {
+      "enum": [
+        "reserve",
+        "release",
+        "commit",
+        "refund"
+      ]
+    },
+    "unit": {
+      "const": "LAB"
+    },
+    "scale": {
+      "const": 2
+    },
+    "status": {
+      "enum": [
+        "RESERVED",
+        "RELEASED",
+        "COMMITTED",
+        "REFUNDED",
+        "REJECTED"
+      ]
+    },
+    "code": {
+      "type": "string"
+    },
+    "requestAmountMinor": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000000000000
+    },
+    "effectAmountMinor": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000000000000
+    },
+    "chargeRequestId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "nativeRequestId": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "quotaAtDecision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "capMinor",
+        "heldMinor",
+        "committedNetMinor",
+        "pendingRefundMinor",
+        "usedMinor",
+        "availableMinor"
+      ],
+      "properties": {
+        "capMinor": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000000000
+        },
+        "heldMinor": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000000000
+        },
+        "committedNetMinor": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000000000
+        },
+        "pendingRefundMinor": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000000000
+        },
+        "usedMinor": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000000000
+        },
+        "availableMinor": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000000000
+        }
+      }
+    },
+    "nativeReceipt": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "nativeReceiptSha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "nativeSequence": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1,
+      "maximum": 1000
+    }
+  },
+  "$comment": "Serialized receipt bytes are canonical and saved unchanged; outer response hashes this exact string. JSON Schema is not proof of journal effect or refund eligibility."
+}

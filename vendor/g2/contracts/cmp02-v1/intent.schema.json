@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:pouriajamali:cmp02:budget-intent:1.0",
+  "title": "CMP-02 synthetic LAB budget intent1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "profile",
+    "version",
+    "storeId",
+    "requestId",
+    "operation",
+    "reservationId",
+    "amountMinor",
+    "unit",
+    "scale",
+    "bindingDigest"
+  ],
+  "properties": {
+    "profile": {
+      "const": "lab-budget-recovery-v1"
+    },
+    "version": {
+      "const": "1.0"
+    },
+    "storeId": {
+      "type": "string",
+      "minLength": 32,
+      "maxLength": 32,
+      "pattern": "^[a-f0-9]{32}$"
+    },
+    "requestId": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$",
+      "not": {
+        "pattern": "[^A-Za-z0-9_-]"
+      }
+    },
+    "operation": {
+      "enum": [
+        "reserve",
+        "release",
+        "commit",
+        "refund"
+      ]
+    },
+    "reservationId": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$",
+      "not": {
+        "pattern": "[^A-Za-z0-9_-]"
+      }
+    },
+    "amountMinor": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000000000000,
+      "description": "Wire number must contain decimal digits only. Integer-valued float/exponent and -0 tokens are rejected beyond JSON Schema value semantics."
+    },
+    "unit": {
+      "const": "LAB"
+    },
+    "scale": {
+      "const": 2
+    },
+    "bindingDigest": {
+      "type": "string",
+      "minLength": 64,
+      "maxLength": 64,
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "operation": {
+            "enum": [
+              "reserve",
+              "refund"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "amountMinor": {
+            "minimum": 1
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "amountMinor": {
+            "const": 0
+          }
+        }
+      }
+    }
+  ],
+  "$comment": "This is a local synthetic policy API, not token accounting, G3/G6 adoption or service proof."
+}

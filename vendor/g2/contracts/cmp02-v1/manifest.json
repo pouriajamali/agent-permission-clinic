@@ -1,0 +1,51 @@
+{
+  "compatibility": {
+    "G2LocalCSharpConsumer": "tested",
+    "G2LocalPythonCLI": "tested",
+    "G3": "not-adopted-or-tested",
+    "G6": "not-adopted-or-tested"
+  },
+  "files": [
+    {
+      "bytes": 7011,
+      "path": "examples/negative-wire-vectors.json",
+      "sha256": "05660368f14599d4078c9795fa0e14d5153ae33b4a0c548855472c61ce29f385"
+    },
+    {
+      "bytes": 6107,
+      "path": "examples/positive-negative-transcript.json",
+      "sha256": "18158972a4aee5388b262967b57e63e22a94e7da6059b104e851e1e267f0a213"
+    },
+    {
+      "bytes": 2240,
+      "path": "intent.schema.json",
+      "sha256": "d433ef78942529d71cdb8c03eb776d3d9d39fafcc6f1809967ee3707e692325a"
+    },
+    {
+      "bytes": 6812,
+      "path": "README.md",
+      "sha256": "a431b3244df5c60b9bdc309fbb52274f7c20730534da5f3f9030bc5bf7b0e934"
+    },
+    {
+      "bytes": 3691,
+      "path": "receipt.schema.json",
+      "sha256": "2646da51f321e0964135de27ee8803684b3eb1019389c53d11b0addd18ac9b35"
+    }
+  ],
+  "nativeDependency": {
+    "archiveSha256": "91e7bcf8f6b2e3c2480179123623b544837dc356f5719e67677870a2367b668a",
+    "repository": "pouriajamali/financial-reconciliation-ledger",
+    "sourceCommit": "36cfa2f042a50b2bffa9680dca09dd1d311fa430",
+    "tag": "v0.1.0-preview.3"
+  },
+  "producerSource": {
+    "path": "adapters/lab_budget.py",
+    "sha256": "d2dafea4a64ae0c0a9dc76445bb0f8c7c5ba6ce021446f4548765c077cbfc0fd"
+  },
+  "profile": "lab-budget-recovery-v1",
+  "scale": 2,
+  "schema": "cmp02-contract-manifest-v1",
+  "scope": "Synthetic local LAB policy/journal coordinator; separate transactions, no cross-file atomicity or live payment.",
+  "unit": "LAB",
+  "version": "1.0"
+}

@@ -1,0 +1,96 @@
+{
+  "profile": "lab-budget-recovery-v1",
+  "version": "1.0",
+  "vectors": [
+    {
+      "name": "old-profile",
+      "wireJson": "{\"amountMinor\":125,\"bindingDigest\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"operation\":\"reserve\",\"profile\":\"lab-service-credit-journal-v1\",\"requestId\":\"reserve\",\"reservationId\":\"service-A\",\"scale\":2,\"storeId\":\"53e9268e0fcb4ebabbdbc8e7efd220bc\",\"unit\":\"LAB\",\"version\":\"1.0\"}",
+      "expectedStatus": "INVALID",
+      "expectedCode": "PROFILE_UNIT"
+    },
+    {
+      "name": "wrong-unit",
+      "wireJson": "{\"amountMinor\":125,\"bindingDigest\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"operation\":\"reserve\",\"profile\":\"lab-budget-recovery-v1\",\"requestId\":\"reserve\",\"reservationId\":\"service-A\",\"scale\":2,\"storeId\":\"53e9268e0fcb4ebabbdbc8e7efd220bc\",\"unit\":\"USD\",\"version\":\"1.0\"}",
+      "expectedStatus": "INVALID",
+      "expectedCode": "PROFILE_UNIT"
+    },
+    {
+      "name": "wrong-scale",
+      "wireJson": "{\"amountMinor\":125,\"bindingDigest\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"operation\":\"reserve\",\"profile\":\"lab-budget-recovery-v1\",\"requestId\":\"reserve\",\"reservationId\":\"service-A\",\"scale\":6,\"storeId\":\"53e9268e0fcb4ebabbdbc8e7efd220bc\",\"unit\":\"LAB\",\"version\":\"1.0\"}",
+      "expectedStatus": "INVALID",
+      "expectedCode": "PROFILE_UNIT"
+    },
+    {
+      "name": "string-amount",
+      "wireJson": "{\"amountMinor\":\"125\",\"bindingDigest\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"operation\":\"reserve\",\"profile\":\"lab-budget-recovery-v1\",\"requestId\":\"reserve\",\"reservationId\":\"service-A\",\"scale\":2,\"storeId\":\"53e9268e0fcb4ebabbdbc8e7efd220bc\",\"unit\":\"LAB\",\"version\":\"1.0\"}",
+      "expectedStatus": "INVALID",
+      "expectedCode": "AMOUNT"
+    },
+    {
+      "name": "float-amount",
+      "wireJson": "{\"amountMinor\":125.0,\"bindingDigest\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"operation\":\"reserve\",\"profile\":\"lab-budget-recovery-v1\",\"requestId\":\"reserve\",\"reservationId\":\"service-A\",\"scale\":2,\"storeId\":\"53e9268e0fcb4ebabbdbc8e7efd220bc\",\"unit\":\"LAB\",\"version\":\"1.0\"}",
+      "expectedStatus": "INVALID",
+      "expectedCode": "AMOUNT"
+    },
+    {
+      "name": "boolean-amount",
+      "wireJson": "{\"amountMinor\":true,\"bindingDigest\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"operation\":\"reserve\",\"profile\":\"lab-budget-recovery-v1\",\"requestId\":\"reserve\",\"reservationId\":\"service-A\",\"scale\":2,\"storeId\":\"53e9268e0fcb4ebabbdbc8e7efd220bc\",\"unit\":\"LAB\",\"version\":\"1.0\"}",
+      "expectedStatus": "INVALID",
+      "expectedCode": "AMOUNT"
+    },
+    {
+      "name": "zero-reserve",
+      "wireJson": "{\"amountMinor\":0,\"bindingDigest\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"operation\":\"reserve\",\"profile\":\"lab-budget-recovery-v1\",\"requestId\":\"reserve\",\"reservationId\":\"service-A\",\"scale\":2,\"storeId\":\"53e9268e0fcb4ebabbdbc8e7efd220bc\",\"unit\":\"LAB\",\"version\":\"1.0\"}",
+      "expectedStatus": "INVALID",
+      "expectedCode": "OPERATION_AMOUNT"
+    },
+    {
+      "name": "nonzero-commit",
+      "wireJson": "{\"amountMinor\":125,\"bindingDigest\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"operation\":\"commit\",\"profile\":\"lab-budget-recovery-v1\",\"requestId\":\"reserve\",\"reservationId\":\"service-A\",\"scale\":2,\"storeId\":\"53e9268e0fcb4ebabbdbc8e7efd220bc\",\"unit\":\"LAB\",\"version\":\"1.0\"}",
+      "expectedStatus": "INVALID",
+      "expectedCode": "OPERATION_AMOUNT"
+    },
+    {
+      "name": "extra-field",
+      "wireJson": "{\"amountMinor\":125,\"bindingDigest\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"operation\":\"reserve\",\"profile\":\"lab-budget-recovery-v1\",\"requestId\":\"reserve\",\"reservationId\":\"service-A\",\"scale\":2,\"storeId\":\"53e9268e0fcb4ebabbdbc8e7efd220bc\",\"unit\":\"LAB\",\"version\":\"1.0\",\"extra\":\"field\"}",
+      "expectedStatus": "INVALID",
+      "expectedCode": "INTENT_SHAPE"
+    },
+    {
+      "name": "bad-binding",
+      "wireJson": "{\"amountMinor\":125,\"bindingDigest\":\"bad\",\"operation\":\"reserve\",\"profile\":\"lab-budget-recovery-v1\",\"requestId\":\"reserve\",\"reservationId\":\"service-A\",\"scale\":2,\"storeId\":\"53e9268e0fcb4ebabbdbc8e7efd220bc\",\"unit\":\"LAB\",\"version\":\"1.0\"}",
+      "expectedStatus": "INVALID",
+      "expectedCode": "BINDING_DIGEST"
+    },
+    {
+      "name": "bad-id",
+      "wireJson": "{\"amountMinor\":125,\"bindingDigest\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"operation\":\"reserve\",\"profile\":\"lab-budget-recovery-v1\",\"requestId\":\" bad\",\"reservationId\":\"service-A\",\"scale\":2,\"storeId\":\"53e9268e0fcb4ebabbdbc8e7efd220bc\",\"unit\":\"LAB\",\"version\":\"1.0\"}",
+      "expectedStatus": "INVALID",
+      "expectedCode": "IDENTITY"
+    },
+    {
+      "name": "bad-store",
+      "wireJson": "{\"amountMinor\":125,\"bindingDigest\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"operation\":\"reserve\",\"profile\":\"lab-budget-recovery-v1\",\"requestId\":\"reserve\",\"reservationId\":\"service-A\",\"scale\":2,\"storeId\":\"bad\",\"unit\":\"LAB\",\"version\":\"1.0\"}",
+      "expectedStatus": "INVALID",
+      "expectedCode": "STORE_ID"
+    },
+    {
+      "name": "negative-amount",
+      "wireJson": "{\"amountMinor\":-1,\"bindingDigest\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"operation\":\"reserve\",\"profile\":\"lab-budget-recovery-v1\",\"requestId\":\"reserve\",\"reservationId\":\"service-A\",\"scale\":2,\"storeId\":\"53e9268e0fcb4ebabbdbc8e7efd220bc\",\"unit\":\"LAB\",\"version\":\"1.0\"}",
+      "expectedStatus": "INVALID",
+      "expectedCode": "INTEGER_ENCODING"
+    },
+    {
+      "name": "negative-zero",
+      "wireJson": "{\"amountMinor\":-0,\"bindingDigest\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"operation\":\"commit\",\"profile\":\"lab-budget-recovery-v1\",\"requestId\":\"reserve\",\"reservationId\":\"service-A\",\"scale\":2,\"storeId\":\"53e9268e0fcb4ebabbdbc8e7efd220bc\",\"unit\":\"LAB\",\"version\":\"1.0\"}",
+      "expectedStatus": "INVALID",
+      "expectedCode": "INTEGER_ENCODING"
+    },
+    {
+      "name": "duplicate-key",
+      "wireJson": "{\"amountMinor\":125,\"bindingDigest\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"operation\":\"reserve\",\"profile\":\"lab-budget-recovery-v1\",\"requestId\":\"reserve\",\"reservationId\":\"service-A\",\"scale\":2,\"scale\":2,\"storeId\":\"53e9268e0fcb4ebabbdbc8e7efd220bc\",\"unit\":\"LAB\",\"version\":\"1.0\"}",
+      "expectedStatus": "INVALID",
+      "expectedCode": "DUPLICATE_PROPERTY"
+    }
+  ]
+}

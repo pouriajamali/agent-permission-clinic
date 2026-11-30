@@ -7,3 +7,5 @@ dist/
 .test-tmp/
 *.sqlite3*
 local-results/
+.local/
+node_modules/

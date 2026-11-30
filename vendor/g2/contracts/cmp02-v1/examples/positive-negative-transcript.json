@@ -1,0 +1,63 @@
+{
+  "commit": {
+    "receipt": "{\"bindingDigest\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"chargeRequestId\":\"commit\",\"code\":\"OK\",\"effectAmountMinor\":125,\"nativeReceipt\":\"{\\\"schema\\\":\\\"synthetic-post-receipt-v1\\\",\\\"profile\\\":\\\"synthetic-ledger-v1\\\",\\\"bookId\\\":\\\"c508f01ff8194c7d9e14096b06170d89\\\",\\\"requestId\\\":\\\"fcb2f40375314c7e9fb5a8bd5bf2105fc3a1575ae883d9fa0cbe836483cbb62a\\\",\\\"sequence\\\":1,\\\"requestSha256\\\":\\\"d4736bb99c32dc69f9efef3a3dc8d9750934083c31f69fd02ac50b1149d309af\\\",\\\"unit\\\":\\\"LAB\\\",\\\"scale\\\":2,\\\"totalDebitMinor\\\":125}\",\"nativeReceiptSha256\":\"f8850326dbcdb99ee4425ed9dc4412540bbcf1d780611779710fa2b450edb3bd\",\"nativeRequestId\":\"fcb2f40375314c7e9fb5a8bd5bf2105fc3a1575ae883d9fa0cbe836483cbb62a\",\"nativeSequence\":1,\"operation\":\"commit\",\"profile\":\"lab-budget-recovery-v1\",\"quotaAtDecision\":{\"availableMinor\":875,\"capMinor\":1000,\"committedNetMinor\":125,\"heldMinor\":0,\"pendingRefundMinor\":0,\"usedMinor\":125},\"requestAmountMinor\":0,\"requestDigest\":\"591afcc0ea9d840987176fd0b6589328b306b67b38a0385cdd71d220b4adc3da\",\"requestId\":\"commit\",\"reservationId\":\"service-A\",\"scale\":2,\"schema\":\"cmp02-budget-receipt-v1\",\"status\":\"COMMITTED\",\"storeId\":\"53e9268e0fcb4ebabbdbc8e7efd220bc\",\"unit\":\"LAB\",\"version\":\"1.0\"}",
+    "receiptSha256": "0f38b2fd277e5126bf05fc56a39742ee61388ab693f03a7fad93f08a1b8bb8d5",
+    "status": "COMMITTED"
+  },
+  "commitIntent": {
+    "amountMinor": 0,
+    "bindingDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "operation": "commit",
+    "profile": "lab-budget-recovery-v1",
+    "requestId": "commit",
+    "reservationId": "service-A",
+    "scale": 2,
+    "storeId": "53e9268e0fcb4ebabbdbc8e7efd220bc",
+    "unit": "LAB",
+    "version": "1.0"
+  },
+  "compatibility": {
+    "G2ConsumerFixture": "locally-tested",
+    "G3": "not-adopted-or-tested",
+    "G6": "not-adopted-or-tested"
+  },
+  "finalQuota": {
+    "availableMinor": 1000,
+    "capMinor": 1000,
+    "committedNetMinor": 0,
+    "heldMinor": 0,
+    "pendingRefundMinor": 0,
+    "usedMinor": 0
+  },
+  "profile": "lab-budget-recovery-v1",
+  "refund": {
+    "receipt": "{\"bindingDigest\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"chargeRequestId\":\"commit\",\"code\":\"OK\",\"effectAmountMinor\":125,\"nativeReceipt\":\"{\\\"schema\\\":\\\"synthetic-post-receipt-v1\\\",\\\"profile\\\":\\\"synthetic-ledger-v1\\\",\\\"bookId\\\":\\\"c508f01ff8194c7d9e14096b06170d89\\\",\\\"requestId\\\":\\\"bfd8ac9a5efa13f51401e7f4d194ce11193045de06a1a47bb7309e6b2d36625a\\\",\\\"sequence\\\":2,\\\"requestSha256\\\":\\\"df83698cf277788a9f3a71d7de4b1a19d47c2aa745b45106f6781370227ff442\\\",\\\"unit\\\":\\\"LAB\\\",\\\"scale\\\":2,\\\"totalDebitMinor\\\":125}\",\"nativeReceiptSha256\":\"cbfb472d592ce0683f99d89946f39db338a49722bd5bda6b2e18b458325a5e84\",\"nativeRequestId\":\"bfd8ac9a5efa13f51401e7f4d194ce11193045de06a1a47bb7309e6b2d36625a\",\"nativeSequence\":2,\"operation\":\"refund\",\"profile\":\"lab-budget-recovery-v1\",\"quotaAtDecision\":{\"availableMinor\":1000,\"capMinor\":1000,\"committedNetMinor\":0,\"heldMinor\":0,\"pendingRefundMinor\":0,\"usedMinor\":0},\"requestAmountMinor\":125,\"requestDigest\":\"dfb9c2667554aa6025c9b205fdc123b8db0a4adebb2ed6ee370751b0a5e450ab\",\"requestId\":\"refund\",\"reservationId\":\"service-A\",\"scale\":2,\"schema\":\"cmp02-budget-receipt-v1\",\"status\":\"REFUNDED\",\"storeId\":\"53e9268e0fcb4ebabbdbc8e7efd220bc\",\"unit\":\"LAB\",\"version\":\"1.0\"}",
+    "receiptSha256": "0c45e4b00f2b29e63ddfac1a226d624df529e1736dc1b4c5772f302116f26278",
+    "status": "REFUNDED"
+  },
+  "rejectedRefund": {
+    "receipt": "{\"bindingDigest\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"chargeRequestId\":\"commit\",\"code\":\"REFUND_EXCEEDS_CHARGE\",\"effectAmountMinor\":0,\"nativeReceipt\":null,\"nativeReceiptSha256\":null,\"nativeRequestId\":null,\"nativeSequence\":null,\"operation\":\"refund\",\"profile\":\"lab-budget-recovery-v1\",\"quotaAtDecision\":{\"availableMinor\":875,\"capMinor\":1000,\"committedNetMinor\":125,\"heldMinor\":0,\"pendingRefundMinor\":0,\"usedMinor\":125},\"requestAmountMinor\":126,\"requestDigest\":\"d3289e414c9b817514ea3be6a6f61c5e407365f04025b171528e06cb55950b56\",\"requestId\":\"refund-too-much\",\"reservationId\":\"service-A\",\"scale\":2,\"schema\":\"cmp02-budget-receipt-v1\",\"status\":\"REJECTED\",\"storeId\":\"53e9268e0fcb4ebabbdbc8e7efd220bc\",\"unit\":\"LAB\",\"version\":\"1.0\"}",
+    "receiptSha256": "072ed95bfabdd5b94c8faaaa6f3f12bb7b101c3175b18d027596311c20fc7a8a",
+    "status": "REJECTED"
+  },
+  "reserve": {
+    "receipt": "{\"bindingDigest\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"chargeRequestId\":null,\"code\":\"OK\",\"effectAmountMinor\":125,\"nativeReceipt\":null,\"nativeReceiptSha256\":null,\"nativeRequestId\":null,\"nativeSequence\":null,\"operation\":\"reserve\",\"profile\":\"lab-budget-recovery-v1\",\"quotaAtDecision\":{\"availableMinor\":875,\"capMinor\":1000,\"committedNetMinor\":0,\"heldMinor\":125,\"pendingRefundMinor\":0,\"usedMinor\":125},\"requestAmountMinor\":125,\"requestDigest\":\"8e54734cc7eb5976cfa4e080a73a9f46989a1e9d863d100660f067dbdcfbd14f\",\"requestId\":\"reserve\",\"reservationId\":\"service-A\",\"scale\":2,\"schema\":\"cmp02-budget-receipt-v1\",\"status\":\"RESERVED\",\"storeId\":\"53e9268e0fcb4ebabbdbc8e7efd220bc\",\"unit\":\"LAB\",\"version\":\"1.0\"}",
+    "receiptSha256": "9c85e07b4a6a81a83888360602c20bf03fc08cfa8052ae0fb8eba493568c5cea",
+    "status": "RESERVED"
+  },
+  "reserveIntent": {
+    "amountMinor": 125,
+    "bindingDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "operation": "reserve",
+    "profile": "lab-budget-recovery-v1",
+    "requestId": "reserve",
+    "reservationId": "service-A",
+    "scale": 2,
+    "storeId": "53e9268e0fcb4ebabbdbc8e7efd220bc",
+    "unit": "LAB",
+    "version": "1.0"
+  },
+  "scale": 2,
+  "unit": "LAB",
+  "version": "1.0"
+}

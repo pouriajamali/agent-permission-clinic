@@ -1,0 +1,1566 @@
+{
+  "schema": "g3-local-runtime-lock/1",
+  "files": [
+    {
+      "path": ".local/native-cli/SettlementTrace.dll",
+      "sha256": "025effe321800cbdcf0c2d502ed440f7531419d86bd6f9746b01e18dd5bea6a2",
+      "bytes": 42496
+    },
+    {
+      "path": ".local/native-cli/SettlementTrace.pdb",
+      "sha256": "38346439917bebcd02b6246b544fb2f6162cf31e3434274a4587115a328228aa",
+      "bytes": 17876
+    },
+    {
+      "path": ".local/native-cli/TraceCli.deps.json",
+      "sha256": "fd517d0ed08e1964f3e643e194f29192d227ab10c170cd3f801db49ea4b5a2a6",
+      "bytes": 867
+    },
+    {
+      "path": ".local/native-cli/TraceCli.dll",
+      "sha256": "ae7a398f79a59d476f8b1707fbe8f2555396cec9873cfe54ee584b7f317dae7b",
+      "bytes": 10752
+    },
+    {
+      "path": ".local/native-cli/TraceCli.pdb",
+      "sha256": "c7c2e59b9cb2f24adf66be8355ad3c3769fd8a9c503a5bdba64918c94e0a4a2f",
+      "bytes": 12496
+    },
+    {
+      "path": ".local/native-cli/TraceCli.runtimeconfig.json",
+      "sha256": "c230a317a54dd960bcbeb5f347f52e18dc665a26f7efda2159fced9a5ac7e097",
+      "bytes": 342
+    },
+    {
+      "path": ".local/ledger-prepared/BUILD-MANIFEST.json",
+      "sha256": "92cb7b631b0575fb976df57126103a1a46dec51ee57d2d57b2b95a970b134a5e",
+      "bytes": 38718
+    },
+    {
+      "path": ".local/ledger-prepared/clretwrc.dll",
+      "sha256": "ee28acf8e79463616d2f12fbd4c21c8372901c3cfd1fd06cff89546fe4b40f14",
+      "bytes": 317736
+    },
+    {
+      "path": ".local/ledger-prepared/clrgc.dll",
+      "sha256": "9e89d7556b870d2c52a8de48a2674574226fe02a118399a4e905eeadc16a6134",
+      "bytes": 687952
+    },
+    {
+      "path": ".local/ledger-prepared/clrgcexp.dll",
+      "sha256": "ddcdb4e27b584c10ffbc7f56de48f4b0a48d2a477f6fe0c6e991328fa8d3735b",
+      "bytes": 733992
+    },
+    {
+      "path": ".local/ledger-prepared/clrjit.dll",
+      "sha256": "3fb61e948095c5cae6e3e11bd9b726e20d98ececc87cb516f48bf56be321595e",
+      "bytes": 2417960
+    },
+    {
+      "path": ".local/ledger-prepared/CONTRIBUTING.md",
+      "sha256": "f9c0a49fffd3c5072f2f3762108bb55d7c50f223efaa50002957643656d96942",
+      "bytes": 1431
+    },
+    {
+      "path": ".local/ledger-prepared/coreclr.dll",
+      "sha256": "606465533979071e8a38855ca5a7cb581dd02c810b77879857920250b063ac7b",
+      "bytes": 4892456
+    },
+    {
+      "path": ".local/ledger-prepared/createdump.exe",
+      "sha256": "779ad31342a01500ce32560551286fd00b8a04778fe2e3867763ce7367e9db5d",
+      "bytes": 73048
+    },
+    {
+      "path": ".local/ledger-prepared/DEPENDENCIES.json",
+      "sha256": "24ea39767da14165aea74983dec7c72a8ce64e522e5d0b233c2702407b2c1c41",
+      "bytes": 2402
+    },
+    {
+      "path": ".local/ledger-prepared/e_sqlite3.dll",
+      "sha256": "b7385d722c83fb52142a00477a726723745916d22a555711ee89834c1111fb2e",
+      "bytes": 1978880
+    },
+    {
+      "path": ".local/ledger-prepared/G2-VERIFICATION.json",
+      "sha256": "b165a15c5dd0048d3d995ff00cdf4ec24c1880a9623a6eb99e61cac7afcdfcb7",
+      "bytes": 717
+    },
+    {
+      "path": ".local/ledger-prepared/hostfxr.dll",
+      "sha256": "be21f1cb81f19454f7e5f5d599e69bc240e8087e3c527a453b2caf2af96814d2",
+      "bytes": 369448
+    },
+    {
+      "path": ".local/ledger-prepared/hostpolicy.dll",
+      "sha256": "8ed8431eec0d2f299af81ad2a61f46ac8a2f6fd2ea6506ad8117cb2cff250797",
+      "bytes": 381224
+    },
+    {
+      "path": ".local/ledger-prepared/ledger.deps.json",
+      "sha256": "08c69863c2daf9b95c7d4836f4b31a9fdef79023eeb75254cbde335e825e189b",
+      "bytes": 33228
+    },
+    {
+      "path": ".local/ledger-prepared/ledger.dll",
+      "sha256": "b040a94864307e5dc5d95566538fd676785ba65ed85d9e0c36585c747e5716da",
+      "bytes": 91136
+    },
+    {
+      "path": ".local/ledger-prepared/ledger.exe",
+      "sha256": "ca658768fb99471f40d4b352de4c8ce2f24d6ba52f6f2ff7d43cd41b1b5bcec7",
+      "bytes": 73728
+    },
+    {
+      "path": ".local/ledger-prepared/ledger.runtimeconfig.json",
+      "sha256": "383bd8eecfec58ddd7e3f60b770c945c76981bf25c31802e1deb2e9a2d096120",
+      "bytes": 373
+    },
+    {
+      "path": ".local/ledger-prepared/LICENSE",
+      "sha256": "64a019c3d9ae2e3f44fa8e3de6f91fd762ca917cbad6339401baace445f7ff83",
+      "bytes": 1070
+    },
+    {
+      "path": ".local/ledger-prepared/Microsoft.CSharp.dll",
+      "sha256": "425e9e52223ab86d725d6c9b9d6eb68f86b20854f8cab88ff3d4e2e1e3b79ed5",
+      "bytes": 989008
+    },
+    {
+      "path": ".local/ledger-prepared/Microsoft.Data.Sqlite.dll",
+      "sha256": "6db4849bbdfd10a8f675cbd30f188903b9e1c193894c9d30f84bdbc41442e202",
+      "bytes": 177504
+    },
+    {
+      "path": ".local/ledger-prepared/Microsoft.DiaSymReader.Native.amd64.dll",
+      "sha256": "ad3e85687b8d2d2eb09d1f097fdf7095372dbb044db5b64179f2d4b8024fed2b",
+      "bytes": 2387256
+    },
+    {
+      "path": ".local/ledger-prepared/Microsoft.Extensions.Caching.Abstractions.dll",
+      "sha256": "b1df96e0e22cbaf98c3dc333f5cb33e6d6785d85980331c6b1611e5806803873",
+      "bytes": 87888
+    },
+    {
+      "path": ".local/ledger-prepared/Microsoft.Extensions.Configuration.Abstractions.dll",
+      "sha256": "bf7779e4ee9b7f703c325bdc0fd612d733099664bee3f1475bfe653d5221392a",
+      "bytes": 46928
+    },
+    {
+      "path": ".local/ledger-prepared/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+      "sha256": "683a9a89b52eddd3591bae90a9b029ebe45d70c6942e0db3fa70e16e441367d3",
+      "bytes": 149328
+    },
+    {
+      "path": ".local/ledger-prepared/Microsoft.Extensions.Diagnostics.Abstractions.dll",
+      "sha256": "1cee5f501bb2845f30529cc3c039d070199043e65ee30605562c32079a4aec9c",
+      "bytes": 46888
+    },
+    {
+      "path": ".local/ledger-prepared/Microsoft.Extensions.FileProviders.Abstractions.dll",
+      "sha256": "390ec9c93bb50062e2b05af9f79e8ca193546a2a68b5d0c9db168a47a2578f6f",
+      "bytes": 38696
+    },
+    {
+      "path": ".local/ledger-prepared/Microsoft.Extensions.Hosting.Abstractions.dll",
+      "sha256": "1ac8dc53f6dd0917776567d160a5b02668b6bf10c6914e3db75f650c386328db",
+      "bytes": 55080
+    },
+    {
+      "path": ".local/ledger-prepared/Microsoft.Extensions.Logging.Abstractions.dll",
+      "sha256": "ab908044cff27b54e0cee8975b5b22083a9434ff6baeb69320ee80c9313afe1c",
+      "bytes": 157520
+    },
+    {
+      "path": ".local/ledger-prepared/Microsoft.Extensions.Options.dll",
+      "sha256": "3459674acb392deea4b1ea13335fc48ee4641b342cd63ee141878d0fd47cfa49",
+      "bytes": 210768
+    },
+    {
+      "path": ".local/ledger-prepared/Microsoft.Extensions.Primitives.dll",
+      "sha256": "9f55105142f3b471a388fa35417afd8701ba4f2678a350e2742f809ae3d41546",
+      "bytes": 96080
+    },
+    {
+      "path": ".local/ledger-prepared/Microsoft.VisualBasic.Core.dll",
+      "sha256": "f1560d4af48291281f4c982b749fc70a26730dc769096644bdf7dd259d732334",
+      "bytes": 1218384
+    },
+    {
+      "path": ".local/ledger-prepared/Microsoft.VisualBasic.dll",
+      "sha256": "aa43724287688e2fe66d7a5b9def70b88f683e90b6ab2aa9bbed90bdd990298a",
+      "bytes": 17192
+    },
+    {
+      "path": ".local/ledger-prepared/Microsoft.Win32.Primitives.dll",
+      "sha256": "ecea026c71153b926a18178b27c4ae20d437a842d4b49a181e552ecbb519698d",
+      "bytes": 15696
+    },
+    {
+      "path": ".local/ledger-prepared/Microsoft.Win32.Registry.dll",
+      "sha256": "a2bd5b220d242913846dad95077c29b362ae63e7c2a0e141273c4a59642cdd07",
+      "bytes": 116520
+    },
+    {
+      "path": ".local/ledger-prepared/mscordaccore.dll",
+      "sha256": "ef9be79aceccdd0e7d1875c56381cce46d7e2997bebb0c38b999a8c51bafad25",
+      "bytes": 1471328
+    },
+    {
+      "path": ".local/ledger-prepared/mscordaccore_amd64_amd64_11.0.26.53018.dll",
+      "sha256": "ef9be79aceccdd0e7d1875c56381cce46d7e2997bebb0c38b999a8c51bafad25",
+      "bytes": 1471328
+    },
+    {
+      "path": ".local/ledger-prepared/mscordbi.dll",
+      "sha256": "cd4684b4f5f72b9d2dc2e19030bda2bd5f85912b18b18261e1c15d492e8c1754",
+      "bytes": 1278856
+    },
+    {
+      "path": ".local/ledger-prepared/mscorlib.dll",
+      "sha256": "064bfe93fe329645645690b9489f8281d566c53dffc70d88182a011898dc6301",
+      "bytes": 59688
+    },
+    {
+      "path": ".local/ledger-prepared/msquic.dll",
+      "sha256": "d363de7b6b08b3c68f0bc87ae74843cb152067a9ea589a265631895f41a0ca45",
+      "bytes": 540480
+    },
+    {
+      "path": ".local/ledger-prepared/netstandard.dll",
+      "sha256": "19f731ef9a7650c7da0022413749e9cf4189551c5944c4d517bd8b09686b0cad",
+      "bytes": 101160
+    },
+    {
+      "path": ".local/ledger-prepared/NOTICE.md",
+      "sha256": "b40ada3c7fcb8424af875f66b5a703f134dbf44a09278b46fc0467b88e1ca4cb",
+      "bytes": 1903
+    },
+    {
+      "path": ".local/ledger-prepared/PROVENANCE.md",
+      "sha256": "fa4814cbce8b850d1e523569237b4df3b7665f596d6896a9c852d4c5a61315ef",
+      "bytes": 8032
+    },
+    {
+      "path": ".local/ledger-prepared/README.md",
+      "sha256": "48e6c0ae92c92f23af1ad7c5d532177fa21e70c622c9d9899497b1c4cf2085a6",
+      "bytes": 12923
+    },
+    {
+      "path": ".local/ledger-prepared/SIGNING-PUBLIC-KEY.pub",
+      "sha256": "a59fbecc53a0b3109212b70a3a51247dbd3529512d189ac2462a27a057dad671",
+      "bytes": 112
+    },
+    {
+      "path": ".local/ledger-prepared/SQLitePCLRaw.batteries_v2.dll",
+      "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b",
+      "bytes": 5120
+    },
+    {
+      "path": ".local/ledger-prepared/SQLitePCLRaw.core.dll",
+      "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7",
+      "bytes": 51200
+    },
+    {
+      "path": ".local/ledger-prepared/SQLitePCLRaw.provider.e_sqlite3.dll",
+      "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3",
+      "bytes": 36864
+    },
+    {
+      "path": ".local/ledger-prepared/System.AppContext.dll",
+      "sha256": "f65939ad2679b43d123503538a77c4fb19b45b6addb664b6ca1840a08ce53914",
+      "bytes": 15184
+    },
+    {
+      "path": ".local/ledger-prepared/System.Buffers.dll",
+      "sha256": "6c9ac4c10baea1be4d2bc4e81483a15086fc705fedeebeeb58dc76007350bbbe",
+      "bytes": 15144
+    },
+    {
+      "path": ".local/ledger-prepared/System.Collections.Concurrent.dll",
+      "sha256": "cd4bc85f0b76d2c77f6f4492bd155edbe15e4fdf7590a72f2bf1dc2b33ea0f49",
+      "bytes": 141096
+    },
+    {
+      "path": ".local/ledger-prepared/System.Collections.dll",
+      "sha256": "991dd721597150c6cf5aa335a353a2f63c6a434ac749219b067482bb26ce10d4",
+      "bytes": 296776
+    },
+    {
+      "path": ".local/ledger-prepared/System.Collections.Immutable.dll",
+      "sha256": "546b9918e059291c0d9f64bece3ac4ddddfb978a806be758b3e19020c56dfc71",
+      "bytes": 1038120
+    },
+    {
+      "path": ".local/ledger-prepared/System.Collections.NonGeneric.dll",
+      "sha256": "7889536ec9316f8531af4b7356a21eb1dae9dc35d9089ea1d6b311df39a09a67",
+      "bytes": 104272
+    },
+    {
+      "path": ".local/ledger-prepared/System.Collections.Specialized.dll",
+      "sha256": "4ad55344750af50520565784ab6b15515805f9704a1b879d8a40628c869ff2e2",
+      "bytes": 104232
+    },
+    {
+      "path": ".local/ledger-prepared/System.ComponentModel.Annotations.dll",
+      "sha256": "963a6da8d402efc4ff7163160342fea08a6661659d676b223ed5e7342fdbff7c",
+      "bytes": 239400
+    },
+    {
+      "path": ".local/ledger-prepared/System.ComponentModel.DataAnnotations.dll",
+      "sha256": "ea91f0d53eebd584d37b90585ac2cf2b505add43fa6db35ca080f60292019a03",
+      "bytes": 16680
+    },
+    {
+      "path": ".local/ledger-prepared/System.ComponentModel.dll",
+      "sha256": "b9f0be76147bf1b3e0af76f7c9508b58ef4b74aa286c09104402a5de0f128075",
+      "bytes": 30544
+    },
+    {
+      "path": ".local/ledger-prepared/System.ComponentModel.EventBasedAsync.dll",
+      "sha256": "c3cc963c77ff9cb76352d6b7a76568d361601e0392828e58e387a5780a80d293",
+      "bytes": 46888
+    },
+    {
+      "path": ".local/ledger-prepared/System.ComponentModel.Primitives.dll",
+      "sha256": "3ba1d1cee741ce5bdb61889893526d181468e71c375683395c0a162747a37b0a",
+      "bytes": 79656
+    },
+    {
+      "path": ".local/ledger-prepared/System.ComponentModel.TypeConverter.dll",
+      "sha256": "7b009fb532e7687a1721840561fb5a363ba71c6d2a4086c317834706a5ce47fe",
+      "bytes": 771880
+    },
+    {
+      "path": ".local/ledger-prepared/System.Configuration.dll",
+      "sha256": "bf43dc34af31d825f65f1e1b8ca1d23562d633c4d588960213d63b4a0afc8dde",
+      "bytes": 19280
+    },
+    {
+      "path": ".local/ledger-prepared/System.Console.dll",
+      "sha256": "4e1ddc69404552e601fffbd20ad234813d2e8ff857c5699bf032d2236c10929b",
+      "bytes": 173904
+    },
+    {
+      "path": ".local/ledger-prepared/System.Core.dll",
+      "sha256": "fdec7fda6d062c9ad5f36c2f553c6d7397cbc3cc3ac64429f79677ccf780ac3d",
+      "bytes": 23336
+    },
+    {
+      "path": ".local/ledger-prepared/System.Data.Common.dll",
+      "sha256": "44967dc5d7f9af25e76bbb357d43c43e88e7d04f8a47f4d70cb78cbdb59a4bee",
+      "bytes": 2774824
+    },
+    {
+      "path": ".local/ledger-prepared/System.Data.DataSetExtensions.dll",
+      "sha256": "135c49fcaaf7a08f25754b312c5c43869d6af1955e1c4386cb635e7acdf82ba5",
+      "bytes": 15656
+    },
+    {
+      "path": ".local/ledger-prepared/System.Data.dll",
+      "sha256": "3726bace91cc2b580e96839316b1a71b24383392d415820267ec1ad21017f4cf",
+      "bytes": 25384
+    },
+    {
+      "path": ".local/ledger-prepared/System.Diagnostics.Contracts.dll",
+      "sha256": "20e6f1866f4304ef09c7f5ed14b2c8c66e221680e184e115b5fcb26ac47a5880",
+      "bytes": 16168
+    },
+    {
+      "path": ".local/ledger-prepared/System.Diagnostics.Debug.dll",
+      "sha256": "1860a7c4b5c876aed0e21d8a8635ffbc174b8e171bcaf400b466b8c44d0aeff1",
+      "bytes": 15656
+    },
+    {
+      "path": ".local/ledger-prepared/System.Diagnostics.DiagnosticSource.dll",
+      "sha256": "0b2e41306dbf9c3eb019adec87f954a26283883f293035bc15263abd1af5975b",
+      "bytes": 522024
+    },
+    {
+      "path": ".local/ledger-prepared/System.Diagnostics.FileVersionInfo.dll",
+      "sha256": "8311b69e3b534b9d9377ff9cb287555e52eb098a81fb7add001ea87c5cadfa60",
+      "bytes": 46928
+    },
+    {
+      "path": ".local/ledger-prepared/System.Diagnostics.Process.dll",
+      "sha256": "00451125b6a52b0f7266df69edc252edf157eede4d1e049008f6c87903a0cc08",
+      "bytes": 456488
+    },
+    {
+      "path": ".local/ledger-prepared/System.Diagnostics.StackTrace.dll",
+      "sha256": "f77e90b3bd1f6f2ab54929884ba9fdd58911028a17b04790321309c35f09356b",
+      "bytes": 42792
+    },
+    {
+      "path": ".local/ledger-prepared/System.Diagnostics.TextWriterTraceListener.dll",
+      "sha256": "a46d57f9eb98bab2e9ba99995804510052a60e48ae794836bc13da1dd7bedb13",
+      "bytes": 67368
+    },
+    {
+      "path": ".local/ledger-prepared/System.Diagnostics.Tools.dll",
+      "sha256": "e61d6ccbe36948d74ee980267079c95a8bd0c652fd72f9463e2112a2db3671a5",
+      "bytes": 15184
+    },
+    {
+      "path": ".local/ledger-prepared/System.Diagnostics.TraceSource.dll",
+      "sha256": "d730f46782e39cb7786be2b2f5efc4ae89658528e8e88bed6ad597b5bfe0977d",
+      "bytes": 141096
+    },
+    {
+      "path": ".local/ledger-prepared/System.Diagnostics.Tracing.dll",
+      "sha256": "b400c4e3485c5f30335cca5828481a7ed3bcb5cdeac81734e536f741a4d382a8",
+      "bytes": 16168
+    },
+    {
+      "path": ".local/ledger-prepared/System.dll",
+      "sha256": "12eccb9ffbea0514de4eb577a4f44877c0e5c600c0d7bba3074d2bbbd2ce852b",
+      "bytes": 50472
+    },
+    {
+      "path": ".local/ledger-prepared/System.Drawing.dll",
+      "sha256": "9bec298c177b229455d24a61342fbafedc2c4880e16992ac62974f91effe976f",
+      "bytes": 20304
+    },
+    {
+      "path": ".local/ledger-prepared/System.Drawing.Primitives.dll",
+      "sha256": "ee7109cad0f34a8aef17178e5631b22d4c8f403c75e93eb0e90b99208601c78c",
+      "bytes": 132904
+    },
+    {
+      "path": ".local/ledger-prepared/System.Dynamic.Runtime.dll",
+      "sha256": "56a47a8980e6b4d1096430a859fe0784d8802af21eddbaaf315e2a872981f64a",
+      "bytes": 16168
+    },
+    {
+      "path": ".local/ledger-prepared/System.Formats.Asn1.dll",
+      "sha256": "fc8f775be68eaf66218f8a87855f0a0229b75f14d2b23b50626960fe5faa2234",
+      "bytes": 268112
+    },
+    {
+      "path": ".local/ledger-prepared/System.Formats.Tar.dll",
+      "sha256": "1a3236f04162ae0da8d30a1dacf6fc14d9ca87775706054539a8695fce7e7085",
+      "bytes": 349992
+    },
+    {
+      "path": ".local/ledger-prepared/System.Globalization.Calendars.dll",
+      "sha256": "8cb1409d038696e623e792942b1a8bdd709ef65b14f680bbee1e262a52d485b7",
+      "bytes": 15696
+    },
+    {
+      "path": ".local/ledger-prepared/System.Globalization.dll",
+      "sha256": "f8c930e23d6d7a07426c06b1e88e464913d30b4ba5b272d300af5f034890d46b",
+      "bytes": 15656
+    },
+    {
+      "path": ".local/ledger-prepared/System.Globalization.Extensions.dll",
+      "sha256": "88f7bdfe8751ba0c95fe90a1fd8f52e05db9843d7622dd0c6403f583b9343bb9",
+      "bytes": 15144
+    },
+    {
+      "path": ".local/ledger-prepared/System.IO.Compression.Brotli.dll",
+      "sha256": "144a0ec128001cf2020cc36b5800c6a1fa885d717ecfea7daa47b0ff8788e79a",
+      "bytes": 83792
+    },
+    {
+      "path": ".local/ledger-prepared/System.IO.Compression.dll",
+      "sha256": "92a1143812102ccf0ae959607e5588b000f94c998a38513ea847c8b16da8c8df",
+      "bytes": 599848
+    },
+    {
+      "path": ".local/ledger-prepared/System.IO.Compression.FileSystem.dll",
+      "sha256": "bd9a1aca6130673a8ad3f206bbe0a8298a885c68ff4fe3c20cb782c293330309",
+      "bytes": 15144
+    },
+    {
+      "path": ".local/ledger-prepared/System.IO.Compression.Native.dll",
+      "sha256": "a7d49dcdfc75cb53f0081acf436b075d9d88659b21c3c932b823fa9c8d67dc10",
+      "bytes": 1388880
+    },
+    {
+      "path": ".local/ledger-prepared/System.IO.Compression.ZipFile.dll",
+      "sha256": "8385b3771e15f9c56a6f2aaf2335ab50675b30978cb9522d528389ecdcda2ed2",
+      "bytes": 124712
+    },
+    {
+      "path": ".local/ledger-prepared/System.IO.dll",
+      "sha256": "ffa15dd261756997686e17fc091fe0934256d6021c96e8e46550ac71b2c247b2",
+      "bytes": 15656
+    },
+    {
+      "path": ".local/ledger-prepared/System.IO.FileSystem.AccessControl.dll",
+      "sha256": "c6c73b60f3307fac4913a08de40741a23baf757592862abc6209be4cb74b050e",
+      "bytes": 100176
+    },
+    {
+      "path": ".local/ledger-prepared/System.IO.FileSystem.dll",
+      "sha256": "b63b27d079825fe6f58fda763c915e65086e48650ec99be7e770406224831ea7",
+      "bytes": 15656
+    },
+    {
+      "path": ".local/ledger-prepared/System.IO.FileSystem.DriveInfo.dll",
+      "sha256": "5c135e5ed6f6c9c0e718622ffce3a665ef23d5f1a7af3ca965a13df68c203ad5",
+      "bytes": 55080
+    },
+    {
+      "path": ".local/ledger-prepared/System.IO.FileSystem.Primitives.dll",
+      "sha256": "e186eefbf16884cfb040e001bd58468ece1c76f6c9d8246f690e3b59648f9c8b",
+      "bytes": 15144
+    },
+    {
+      "path": ".local/ledger-prepared/System.IO.FileSystem.Watcher.dll",
+      "sha256": "c81d84c6494cc96f625794a47fb727a1eaca1872d99be0ef00db9f6fbb55962c",
+      "bytes": 87848
+    },
+    {
+      "path": ".local/ledger-prepared/System.IO.IsolatedStorage.dll",
+      "sha256": "3757996a7599f62e78146b834da8373952ebbfe79253bbf52be14b2acd626f5a",
+      "bytes": 87848
+    },
+    {
+      "path": ".local/ledger-prepared/System.IO.MemoryMappedFiles.dll",
+      "sha256": "c5ee882b15016a7d7710354c0906492bd50a5d656c229461f82388027c82f5d4",
+      "bytes": 83752
+    },
+    {
+      "path": ".local/ledger-prepared/System.IO.Pipelines.dll",
+      "sha256": "68f446678013540cda26456bb6a4a91fb84ac8c5ffdf3e4e7b91a521bb9aaef0",
+      "bytes": 202536
+    },
+    {
+      "path": ".local/ledger-prepared/System.IO.Pipes.AccessControl.dll",
+      "sha256": "30925cf3fbf988c7a20fbd6edcc6c5f58a28206290cf96e7fbaf82c953258c42",
+      "bytes": 15656
+    },
+    {
+      "path": ".local/ledger-prepared/System.IO.Pipes.dll",
+      "sha256": "a896701c7d471d51c61bd5f9826eec71e83ce8e1b337bf4c14a2c7f1035a6b9c",
+      "bytes": 165672
+    },
+    {
+      "path": ".local/ledger-prepared/System.IO.UnmanagedMemoryStream.dll",
+      "sha256": "df78d51b2ebcfa39c4265ac590372815ead6535384c828d0ee88c745edeb3c5a",
+      "bytes": 15696
+    },
+    {
+      "path": ".local/ledger-prepared/System.Linq.AsyncEnumerable.dll",
+      "sha256": "3930814bae5e88c7f30c8dd85564b2cff58e8755c297f0ca84a13f678540b741",
+      "bytes": 1496872
+    },
+    {
+      "path": ".local/ledger-prepared/System.Linq.dll",
+      "sha256": "cd6bbe66c7fd7145f0b65b81bfad1517392f1f477052dd7e618304f93f7f3954",
+      "bytes": 755496
+    },
+    {
+      "path": ".local/ledger-prepared/System.Linq.Expressions.dll",
+      "sha256": "6c15c9cb05f6077c0cc067ad02cffd382acf6f84c565040a53d3569862a53459",
+      "bytes": 3876688
+    },
+    {
+      "path": ".local/ledger-prepared/System.Linq.Parallel.dll",
+      "sha256": "5b7f493780502657696960d8ce4cc0e8e3cf72b6a4c262bf74e5f63ffbddbd23",
+      "bytes": 890704
+    },
+    {
+      "path": ".local/ledger-prepared/System.Linq.Queryable.dll",
+      "sha256": "90f6ce444e876295c7b7885df73cb95fb5f101f45d81e6b4808433522249d2aa",
+      "bytes": 194344
+    },
+    {
+      "path": ".local/ledger-prepared/System.Memory.dll",
+      "sha256": "a10265265f6e885e9d8518a88205722f4acf2e386f42d9d74f6b1f3f2b18a10a",
+      "bytes": 173864
+    },
+    {
+      "path": ".local/ledger-prepared/System.Net.dll",
+      "sha256": "a488495275905172415bd37be294f5988ac849288fe0483024070f24fdcca656",
+      "bytes": 17192
+    },
+    {
+      "path": ".local/ledger-prepared/System.Net.Http.dll",
+      "sha256": "a86802733ba85dc875e7f9b28b341f55825dbbc36c19b497bb60556542b311d6",
+      "bytes": 1726248
+    },
+    {
+      "path": ".local/ledger-prepared/System.Net.Http.Json.dll",
+      "sha256": "7ab0009f2c4e217ba4c05c28329161778fa4db8553a24460a76340f2fa02bc7e",
+      "bytes": 128808
+    },
+    {
+      "path": ".local/ledger-prepared/System.Net.HttpListener.dll",
+      "sha256": "d8d7c603ccbbc63610af868bd4cd4ba7ede316fe4eab88866f518ae2a44107a2",
+      "bytes": 526120
+    },
+    {
+      "path": ".local/ledger-prepared/System.Net.Mail.dll",
+      "sha256": "4c3b424b4322a8d6eb09ab24649fe32d3d4ad946cd78e6cd799e92744503b95f",
+      "bytes": 485200
+    },
+    {
+      "path": ".local/ledger-prepared/System.Net.NameResolution.dll",
+      "sha256": "ee940086b32e4dfe7eeb9ab7a6245959f63bd50860f75c41931722b60f02098f",
+      "bytes": 231208
+    },
+    {
+      "path": ".local/ledger-prepared/System.Net.NetworkInformation.dll",
+      "sha256": "1023537f4b9cf59723b6a7d061be706b59ac80c7836b50e6943c352f40ade10e",
+      "bytes": 153424
+    },
+    {
+      "path": ".local/ledger-prepared/System.Net.Ping.dll",
+      "sha256": "7d20c1194d1f1b024a1b3740a9c178c26e7fdf1cae3c5015b6b73a3aacb422f3",
+      "bytes": 91944
+    },
+    {
+      "path": ".local/ledger-prepared/System.Net.Primitives.dll",
+      "sha256": "c18044686d2efa7d22984125efcfdbf932c8383e06844d0b1878d032cbfd8e43",
+      "bytes": 218920
+    },
+    {
+      "path": ".local/ledger-prepared/System.Net.Quic.dll",
+      "sha256": "e52288f87fc3f8ebf21eee02b68b5bf7a7504227d0e179139d10c650a8955a8a",
+      "bytes": 358224
+    },
+    {
+      "path": ".local/ledger-prepared/System.Net.Requests.dll",
+      "sha256": "42af1b5ae55c3fae55ada1ae28290eec1d4eedeac6e1ee265bc46a5847768f6a",
+      "bytes": 370472
+    },
+    {
+      "path": ".local/ledger-prepared/System.Net.Security.dll",
+      "sha256": "9d4b29d62cc5a0c5cf5b622df345e6f32a6031a6afe67a62290738ef439ebdb0",
+      "bytes": 694056
+    },
+    {
+      "path": ".local/ledger-prepared/System.Net.ServerSentEvents.dll",
+      "sha256": "215abcb1552ebaf23b50fa492204f069b4ae03adeeed362f737a40c155d919d3",
+      "bytes": 83792
+    },
+    {
+      "path": ".local/ledger-prepared/System.Net.ServicePoint.dll",
+      "sha256": "64f1fb7910eb1adaa5729b520655c7c31caf6ea640485ae948e93cdc87c0f088",
+      "bytes": 15144
+    },
+    {
+      "path": ".local/ledger-prepared/System.Net.Sockets.dll",
+      "sha256": "55a184b6561f7ae0513380f959929215248c6ac847621093465ddbc33c0fdefc",
+      "bytes": 542504
+    },
+    {
+      "path": ".local/ledger-prepared/System.Net.WebClient.dll",
+      "sha256": "1c377714e2ea354d03fcd520bbd2a22c5848399c338fca66ffde7b71b22dc7fd",
+      "bytes": 169768
+    },
+    {
+      "path": ".local/ledger-prepared/System.Net.WebHeaderCollection.dll",
+      "sha256": "6fc7b01060ccfcda9979363bec66229a03e342425beba58180c9012691e402be",
+      "bytes": 63272
+    },
+    {
+      "path": ".local/ledger-prepared/System.Net.WebProxy.dll",
+      "sha256": "b728db2014ed489357a42a24071b17839717daf3c7c8de4cfdfb2f28e88e7c67",
+      "bytes": 46888
+    },
+    {
+      "path": ".local/ledger-prepared/System.Net.WebSockets.Client.dll",
+      "sha256": "8642495131e01cb9538989ae621518054e486bcb1bd41e5cfacc3bce4a815987",
+      "bytes": 104232
+    },
+    {
+      "path": ".local/ledger-prepared/System.Net.WebSockets.dll",
+      "sha256": "e6e13f50c3ebce26d17228cdca6a9ce34a176865e6149a5de7c8244ee6dc131b",
+      "bytes": 243536
+    },
+    {
+      "path": ".local/ledger-prepared/System.Numerics.dll",
+      "sha256": "2ce173352e1d6d6914651b47805eb2277730e983bd993b4c0622a2b653b93870",
+      "bytes": 15144
+    },
+    {
+      "path": ".local/ledger-prepared/System.Numerics.Vectors.dll",
+      "sha256": "f4415f2df93e1bedb1b2c3378b75c8568db178c63e56ba67aa711c47f906484d",
+      "bytes": 16168
+    },
+    {
+      "path": ".local/ledger-prepared/System.ObjectModel.dll",
+      "sha256": "953ab5669bcd9de4d7567a0c857bfaa277a8b9da1378ad67ce553bfd57137566",
+      "bytes": 79656
+    },
+    {
+      "path": ".local/ledger-prepared/System.Private.CoreLib.dll",
+      "sha256": "7b82f62a60e1673863813dd78af931a775be0630570a377cffa9e8cb9cb7abab",
+      "bytes": 18233168
+    },
+    {
+      "path": ".local/ledger-prepared/System.Private.DataContractSerialization.dll",
+      "sha256": "6fa8d05df7dc4ea0b4d06b27e85fcd0f8c53db5cf8edef02a277cbb72dd8e868",
+      "bytes": 2049872
+    },
+    {
+      "path": ".local/ledger-prepared/System.Private.Uri.dll",
+      "sha256": "3a816f1adbf1dc23ae0ddfaddc90de861bf7685cc675412cb8897dcaf148d5d0",
+      "bytes": 247592
+    },
+    {
+      "path": ".local/ledger-prepared/System.Private.Xml.dll",
+      "sha256": "36fc8d389d292b53b0fe55976e952a8ebd8a33c0c33b5b7e1455a85547557f05",
+      "bytes": 7620392
+    },
+    {
+      "path": ".local/ledger-prepared/System.Private.Xml.Linq.dll",
+      "sha256": "b7d9380c831687a35312be2023a4c787d82484512d7da797b4b031df0ab47c54",
+      "bytes": 370512
+    },
+    {
+      "path": ".local/ledger-prepared/System.Reflection.DispatchProxy.dll",
+      "sha256": "4324d13b77cc47dca3fb6f48896fcca018903d23bfc05fcff0480439aec2af42",
+      "bytes": 75560
+    },
+    {
+      "path": ".local/ledger-prepared/System.Reflection.dll",
+      "sha256": "0be7176091316419631f5cad813d822a4f4a001a419933796953c95d6836a47a",
+      "bytes": 16208
+    },
+    {
+      "path": ".local/ledger-prepared/System.Reflection.Emit.dll",
+      "sha256": "582e623b47c20266f0183cdde9c415d3a04de9964c23ee7d24a78dd3284e5f88",
+      "bytes": 309072
+    },
+    {
+      "path": ".local/ledger-prepared/System.Reflection.Emit.ILGeneration.dll",
+      "sha256": "53d18e07afad248e8fe29b5305538aa3e08390e27c0c076e0653a6e65a3529c6",
+      "bytes": 15656
+    },
+    {
+      "path": ".local/ledger-prepared/System.Reflection.Emit.Lightweight.dll",
+      "sha256": "fa236e451394eb1eb40370144c2e66e14c40475fe6599829b0fb63a41c1f9553",
+      "bytes": 15656
+    },
+    {
+      "path": ".local/ledger-prepared/System.Reflection.Extensions.dll",
+      "sha256": "48f2c9de2627ecd959de7865997798023023387e75b1bd3582f2bc3c500ee36b",
+      "bytes": 15144
+    },
+    {
+      "path": ".local/ledger-prepared/System.Reflection.Metadata.dll",
+      "sha256": "95d3bd90185aa432301921e7842d81afe85675c6d1de38da3e54365b5c451d44",
+      "bytes": 1169192
+    },
+    {
+      "path": ".local/ledger-prepared/System.Reflection.Primitives.dll",
+      "sha256": "73f58c28ec11a0d19cbdace576f9081b2ceb5b932eac6374a2b3d7615e429bdd",
+      "bytes": 15696
+    },
+    {
+      "path": ".local/ledger-prepared/System.Reflection.TypeExtensions.dll",
+      "sha256": "0f049910407fe74845d0edce44912858166ce1a38862fa14e96cd55e71e37625",
+      "bytes": 42832
+    },
+    {
+      "path": ".local/ledger-prepared/System.Resources.Reader.dll",
+      "sha256": "51b8b0ba05d342881134fd171edc84227066951a6a2d869e318a4ff2e97b82c8",
+      "bytes": 15144
+    },
+    {
+      "path": ".local/ledger-prepared/System.Resources.ResourceManager.dll",
+      "sha256": "38ff823d624a1fc805c0953d193558544a4fe3b81d551c47e64acb10f9959f0a",
+      "bytes": 15656
+    },
+    {
+      "path": ".local/ledger-prepared/System.Resources.Writer.dll",
+      "sha256": "b771b34751fb01cfec7d9f46dd969c157156b7781005810b864da297ebc49119",
+      "bytes": 50984
+    },
+    {
+      "path": ".local/ledger-prepared/System.Runtime.CompilerServices.Unsafe.dll",
+      "sha256": "5e4fad5b6a6a8076ad7a3f8bbf9206dbd6251820b3025d25fda17913e7e4c27c",
+      "bytes": 15144
+    },
+    {
+      "path": ".local/ledger-prepared/System.Runtime.CompilerServices.VisualC.dll",
+      "sha256": "561ee870cd436b8ae3c0bfebb6a8165fb92c2984b97db76ea7c3f7493a0c7464",
+      "bytes": 30504
+    },
+    {
+      "path": ".local/ledger-prepared/System.Runtime.dll",
+      "sha256": "fa44e6e28f385224ff981086d9ca7aad2c9f49ee4de0152913eff60cb4e25416",
+      "bytes": 45864
+    },
+    {
+      "path": ".local/ledger-prepared/System.Runtime.Extensions.dll",
+      "sha256": "0ab15fcd8b45ed4182590ec5ef20855126f2aaf555ea2b83388be12ad5b8005f",
+      "bytes": 17704
+    },
+    {
+      "path": ".local/ledger-prepared/System.Runtime.Handles.dll",
+      "sha256": "80573a03543793559045a566636f7ed5b71e39807e4a6dd9d384bd7f8e9af7c7",
+      "bytes": 15656
+    },
+    {
+      "path": ".local/ledger-prepared/System.Runtime.InteropServices.dll",
+      "sha256": "fb7675efff90e61538aecf6224d49ccfd48380f86c501b5d28aa2a2fdb15c4c7",
+      "bytes": 112424
+    },
+    {
+      "path": ".local/ledger-prepared/System.Runtime.InteropServices.JavaScript.dll",
+      "sha256": "140b4212041600df3397f7dcecb6913267f83d6b7ef413ca02ef8ce54b9f3526",
+      "bytes": 51024
+    },
+    {
+      "path": ".local/ledger-prepared/System.Runtime.InteropServices.RuntimeInformation.dll",
+      "sha256": "06802c69f00bf1036e4ddb4b21da6ae2462215983d27958b923743058165fb72",
+      "bytes": 15184
+    },
+    {
+      "path": ".local/ledger-prepared/System.Runtime.Intrinsics.dll",
+      "sha256": "18ac610d391b464cdca5cfec0da595d2855930e847214d28f243e63b6284e48f",
+      "bytes": 18728
+    },
+    {
+      "path": ".local/ledger-prepared/System.Runtime.Loader.dll",
+      "sha256": "b150d78e6ca4f639bcef30032087c2b97399bf78a3b04838a75caf9860756141",
+      "bytes": 15656
+    },
+    {
+      "path": ".local/ledger-prepared/System.Runtime.Numerics.dll",
+      "sha256": "393a66a13f12217d504a863d38648916d096ff8142c63a9f941e9d92f1213711",
+      "bytes": 562984
+    },
+    {
+      "path": ".local/ledger-prepared/System.Runtime.Serialization.dll",
+      "sha256": "ca7a84fbbbe9fdfe4b4985fbbe220812d0d0ec96b2883c9efed276a3e46b74e1",
+      "bytes": 16680
+    },
+    {
+      "path": ".local/ledger-prepared/System.Runtime.Serialization.Formatters.dll",
+      "sha256": "db523647f12bc378ec03b73bc6ee2fe77b728476a6418fce2d171019931d032f",
+      "bytes": 124752
+    },
+    {
+      "path": ".local/ledger-prepared/System.Runtime.Serialization.Json.dll",
+      "sha256": "2d579b4dd31765870a3dcf1a97c1c1783fa125be5a4d86631b700cd325cf31b6",
+      "bytes": 15696
+    },
+    {
+      "path": ".local/ledger-prepared/System.Runtime.Serialization.Primitives.dll",
+      "sha256": "b8db22db01fc8a90f380ed11a12e366dd6999f9ecb6a2780dfffdfa2b82984e5",
+      "bytes": 38736
+    },
+    {
+      "path": ".local/ledger-prepared/System.Runtime.Serialization.Xml.dll",
+      "sha256": "26cda600b6ef06ca246f07501aed7e8cd0087a713227e4cb4326b4a0fd4c9efa",
+      "bytes": 16720
+    },
+    {
+      "path": ".local/ledger-prepared/System.Security.AccessControl.dll",
+      "sha256": "87496308c29f0441d7e6033a4e5808798ca27e6802a11a1fc09773637f1a21c0",
+      "bytes": 227152
+    },
+    {
+      "path": ".local/ledger-prepared/System.Security.Claims.dll",
+      "sha256": "48dc8f0df9978f5cd510dd70911591286126d58523c6947e528d793b5e59cf92",
+      "bytes": 100136
+    },
+    {
+      "path": ".local/ledger-prepared/System.Security.Cryptography.Algorithms.dll",
+      "sha256": "5ec6e6025d07b3864888e58a867f7c1fe194d0e4c78e3999988ba30d4bc2799e",
+      "bytes": 17192
+    },
+    {
+      "path": ".local/ledger-prepared/System.Security.Cryptography.Cng.dll",
+      "sha256": "d9628b3d052ea6c9edce45ee113138bb4d5b5f650bf4385e09febdcbfdd2e42e",
+      "bytes": 16168
+    },
+    {
+      "path": ".local/ledger-prepared/System.Security.Cryptography.Csp.dll",
+      "sha256": "69f745009d2d198dc7a3560eeac0a56c4dc7f3bc2d826c2386206b971339b771",
+      "bytes": 16168
+    },
+    {
+      "path": ".local/ledger-prepared/System.Security.Cryptography.dll",
+      "sha256": "582a43dc0d9d85d93be75878f80dbf853648afe906a3e823f41306e1fec860de",
+      "bytes": 2766632
+    },
+    {
+      "path": ".local/ledger-prepared/System.Security.Cryptography.Encoding.dll",
+      "sha256": "9a374e7ba73b59209e861d6a35bc3f3c70add40d0d5d8f3ab8ae345e4654605e",
+      "bytes": 15656
+    },
+    {
+      "path": ".local/ledger-prepared/System.Security.Cryptography.OpenSsl.dll",
+      "sha256": "5794b3283e6232e2098a8ea054833b9f75b4aa66d2a4db347c789847da5f2e8c",
+      "bytes": 15656
+    },
+    {
+      "path": ".local/ledger-prepared/System.Security.Cryptography.Primitives.dll",
+      "sha256": "b16544504b4b7bb5c5a4bbc98b52c8bc98bd28825c9f4e134be859d1a7fd37f3",
+      "bytes": 15656
+    },
+    {
+      "path": ".local/ledger-prepared/System.Security.Cryptography.X509Certificates.dll",
+      "sha256": "71550c081f0c5d8a3973694071e0e2b372209ee486837ff5f1c0b350e4d9c2c5",
+      "bytes": 16680
+    },
+    {
+      "path": ".local/ledger-prepared/System.Security.dll",
+      "sha256": "400ff0bb85fc86b736348de9a7fb87cc57b8bcdebfbd2175d031bdb1258c16aa",
+      "bytes": 18216
+    },
+    {
+      "path": ".local/ledger-prepared/System.Security.Principal.dll",
+      "sha256": "586bfeb3393bad206405cee6be047060f92b882faff6f797d69a3c58d385f0e0",
+      "bytes": 15144
+    },
+    {
+      "path": ".local/ledger-prepared/System.Security.Principal.Windows.dll",
+      "sha256": "4b8b660722e2bbed36e6b616b8a893577292c6597b2b44a897701186324a61d8",
+      "bytes": 177960
+    },
+    {
+      "path": ".local/ledger-prepared/System.Security.SecureString.dll",
+      "sha256": "20b733f978e51337bbd24c8d3413930daa5423b0989d2716a39be7d6e1273ad8",
+      "bytes": 15656
+    },
+    {
+      "path": ".local/ledger-prepared/System.ServiceModel.Web.dll",
+      "sha256": "2b9bab8daf88b3be380e526753c144a8a3a727bf5c3f64c9ff42250a99f15797",
+      "bytes": 16680
+    },
+    {
+      "path": ".local/ledger-prepared/System.ServiceProcess.dll",
+      "sha256": "09a9c7678b54ea931a7cc1cec00a99dbdbccd8cd81c07d96ac42358357a8ad4e",
+      "bytes": 15656
+    },
+    {
+      "path": ".local/ledger-prepared/System.Text.Encoding.CodePages.dll",
+      "sha256": "6a3d63c54baed95d3c0bb53d379789c2fcd68716a65bb8dfe6606817d74cb54e",
+      "bytes": 861992
+    },
+    {
+      "path": ".local/ledger-prepared/System.Text.Encoding.dll",
+      "sha256": "b7f4b7e48f6740a37c493144d283ae8be1ef8170a025a0e987016ca211491d7c",
+      "bytes": 15656
+    },
+    {
+      "path": ".local/ledger-prepared/System.Text.Encoding.Extensions.dll",
+      "sha256": "86d526b20d8fc312bef60211e373b3ef469add80b0579a5072e4a4038d927943",
+      "bytes": 15696
+    },
+    {
+      "path": ".local/ledger-prepared/System.Text.Encodings.Web.dll",
+      "sha256": "cfee0310dab851e6f2d668798aae3d9a446b183b2dc3bd5f8f175c69e333c3b2",
+      "bytes": 124752
+    },
+    {
+      "path": ".local/ledger-prepared/System.Text.Json.dll",
+      "sha256": "a13f18c851af3dce1a1f050ac157d34f674184f103961f76d94d201cc3077641",
+      "bytes": 2500432
+    },
+    {
+      "path": ".local/ledger-prepared/System.Text.RegularExpressions.dll",
+      "sha256": "c30fde3847f9177fb9a10eeb45d9093f0a16dd4fcd0c4976213938ff449f4378",
+      "bytes": 1075024
+    },
+    {
+      "path": ".local/ledger-prepared/System.Threading.AccessControl.dll",
+      "sha256": "b9d0723791982db62ce37329db3fa679cd0ea69aa7eef4a6d1f6ce9513eb39e4",
+      "bytes": 71464
+    },
+    {
+      "path": ".local/ledger-prepared/System.Threading.Channels.dll",
+      "sha256": "f77110c4eda9d9f9fb3d7c47e7e94d7b697b07914d5ca65dd445fe733d5382b4",
+      "bytes": 161576
+    },
+    {
+      "path": ".local/ledger-prepared/System.Threading.dll",
+      "sha256": "a924949795fed97dd698f80ec588f827732937d0bc0c898d7286d300c4c72e9d",
+      "bytes": 83752
+    },
+    {
+      "path": ".local/ledger-prepared/System.Threading.Overlapped.dll",
+      "sha256": "9c71ec9b185b54b38919ccdc6f39a4f3e72d1593f1301cb02dfeec06c96995ae",
+      "bytes": 15656
+    },
+    {
+      "path": ".local/ledger-prepared/System.Threading.Tasks.Dataflow.dll",
+      "sha256": "a5ea752f4a672f2a8f785c24cc6a8ffba5ef7d857866187a2928b86dc40bc96b",
+      "bytes": 476968
+    },
+    {
+      "path": ".local/ledger-prepared/System.Threading.Tasks.dll",
+      "sha256": "8683b1c24d8af982534e89775427e3d81431b28448f0cb58c96f318f8791933a",
+      "bytes": 16680
+    },
+    {
+      "path": ".local/ledger-prepared/System.Threading.Tasks.Extensions.dll",
+      "sha256": "4d3f69b10caa688feff576c10eb3c43e8f90eee85b9a76f4911c962b3916e3f6",
+      "bytes": 15656
+    },
+    {
+      "path": ".local/ledger-prepared/System.Threading.Tasks.Parallel.dll",
+      "sha256": "3ae74663c9df934d9f46e2cd15bb14fb7468ce6a9801225ad8f40b4102853793",
+      "bytes": 137000
+    },
+    {
+      "path": ".local/ledger-prepared/System.Threading.Thread.dll",
+      "sha256": "c6b77423d57788ffb7531003aa614a4df5e3dbd7674e6f8df0f60fc07cfdcef4",
+      "bytes": 15656
+    },
+    {
+      "path": ".local/ledger-prepared/System.Threading.ThreadPool.dll",
+      "sha256": "9c256f25f6f1b4b0a45c0eea0c30bcd096d03161e98ac96b0600b5b9a143b41e",
+      "bytes": 15656
+    },
+    {
+      "path": ".local/ledger-prepared/System.Threading.Timer.dll",
+      "sha256": "18587cf7f71aa6f2b3b9694b62887b75c470525a036d444ca2cfd8ea6706e4e1",
+      "bytes": 15144
+    },
+    {
+      "path": ".local/ledger-prepared/System.Transactions.dll",
+      "sha256": "0fd1efc22a77f3946eb6d98aa29a4cdaf865d0d2f96dda323239c287e2132c71",
+      "bytes": 16680
+    },
+    {
+      "path": ".local/ledger-prepared/System.Transactions.Local.dll",
+      "sha256": "ab5d3b8d6df086b0944fbb7bd63776ab76856e2b55cd0f82717f422b35ee8a0f",
+      "bytes": 640808
+    },
+    {
+      "path": ".local/ledger-prepared/System.ValueTuple.dll",
+      "sha256": "3b563108990708e6b49a777757c95849026580e4d96b8604d4f0672f9d1190bb",
+      "bytes": 15656
+    },
+    {
+      "path": ".local/ledger-prepared/System.Web.dll",
+      "sha256": "fd29832c69a727f3ffaf77b47909b23d827461f3258c8e12b2ac11b834315c3e",
+      "bytes": 15144
+    },
+    {
+      "path": ".local/ledger-prepared/System.Web.HttpUtility.dll",
+      "sha256": "7a23327b11e7cb58a96faf66346efc4be67541143e60e3d4e4fb82890a9ab676",
+      "bytes": 63272
+    },
+    {
+      "path": ".local/ledger-prepared/System.Windows.dll",
+      "sha256": "0914fced5556a243d8b6fce14615a6b98376d5dbe8592dc53f4423316124570e",
+      "bytes": 15696
+    },
+    {
+      "path": ".local/ledger-prepared/System.Xml.dll",
+      "sha256": "88b8b41aafd4eb70c5c5400beeddb22ea8aafe9fd482bddcb8d440ba92060cb1",
+      "bytes": 23336
+    },
+    {
+      "path": ".local/ledger-prepared/System.Xml.Linq.dll",
+      "sha256": "8d66e68178a52a7549782ccc4297d1a4b5f9d033f33f0dce837153d63be142bb",
+      "bytes": 15656
+    },
+    {
+      "path": ".local/ledger-prepared/System.Xml.ReaderWriter.dll",
+      "sha256": "95d35ba7db98493640352ea4e3d868a0689cb6e4b2eaafaa3af54d7432a6df1e",
+      "bytes": 21800
+    },
+    {
+      "path": ".local/ledger-prepared/System.Xml.Serialization.dll",
+      "sha256": "7e603bcd62d56c8abe4c85a7d255afe0f6e48ff665b70da681d75e7365f95cc8",
+      "bytes": 16208
+    },
+    {
+      "path": ".local/ledger-prepared/System.Xml.XDocument.dll",
+      "sha256": "f63f78d2a2e7a629fec20ed2c4133a1c909f30405a8a708067a8a19b5f19ba18",
+      "bytes": 15656
+    },
+    {
+      "path": ".local/ledger-prepared/System.Xml.XmlDocument.dll",
+      "sha256": "1f86c1964bf9ec47bea3b496bbed97b570a81ec3e8f1ce9e67afe041f61dcd92",
+      "bytes": 15656
+    },
+    {
+      "path": ".local/ledger-prepared/System.Xml.XmlSerializer.dll",
+      "sha256": "36873f185476744d3d9b459010551498762bb1dafaa29304ef7b5a9f4275bd64",
+      "bytes": 17704
+    },
+    {
+      "path": ".local/ledger-prepared/System.Xml.XPath.dll",
+      "sha256": "34b89ef7d42291616b45f4baff40db7b2a2679ad377b85f17651252a0211f8e0",
+      "bytes": 15696
+    },
+    {
+      "path": ".local/ledger-prepared/System.Xml.XPath.XDocument.dll",
+      "sha256": "c6835f4e291a758c6d67da2ef6029db0d0b5fec1ecebd949e484d79e022ada5c",
+      "bytes": 30544
+    },
+    {
+      "path": ".local/ledger-prepared/WindowsBase.dll",
+      "sha256": "324d05e38839bc9c3d35f1aa27101aa95373246c97be9f05368ac76fb60f643b",
+      "bytes": 16208
+    },
+    {
+      "path": ".local/ledger-prepared/docs/ACCEPTED-CLARIFICATIONS.md",
+      "sha256": "7314cf38422d5ad6cde57994ddfcb2d1d99ba7c03792051311ba1d4dce718407",
+      "bytes": 699
+    },
+    {
+      "path": ".local/ledger-prepared/docs/CASE-STUDY.md",
+      "sha256": "2f36b9d4934fb1e3c8a4fee875e11b0d2162f28ec75ee64676e51ce6703b077e",
+      "bytes": 7279
+    },
+    {
+      "path": ".local/ledger-prepared/docs/CI-POLICY.md",
+      "sha256": "d1ca0a760eb885b46be3f00be5688250b35df585735b9817de7f2daf0bc4b255",
+      "bytes": 4330
+    },
+    {
+      "path": ".local/ledger-prepared/docs/CONTRACT.md",
+      "sha256": "ab6579d16c33da060ccfd926f4fae751993a98622f515f1d5bbf3af0cbb2df91",
+      "bytes": 10132
+    },
+    {
+      "path": ".local/ledger-prepared/docs/RELEASE-v0.1.0-preview.1.md",
+      "sha256": "d3c1a842e91b0f119d4e543005535db5b9172e4ae5e2f3d323034bfcc32704af",
+      "bytes": 1312
+    },
+    {
+      "path": ".local/ledger-prepared/docs/RELEASE-v0.1.0-preview.2.md",
+      "sha256": "c3d4d4a8c5c87a5129e506be3f24f905965db575b95279c09e0e223dff99e790",
+      "bytes": 3179
+    },
+    {
+      "path": ".local/ledger-prepared/docs/RELEASE-v0.1.0-preview.3.md",
+      "sha256": "5e5f263e4a047d64547213406489b51a402933c2dfae0c79e4f1212d5716bb1a",
+      "bytes": 2175
+    },
+    {
+      "path": ".local/ledger-prepared/docs/SDK11-OBSERVED-INPUT-STATUS.json",
+      "sha256": "62ac1e8a36fa21899f4f190f1d02fee7b24d1c533daef0e699bb00d84ad720f7",
+      "bytes": 2941
+    },
+    {
+      "path": ".local/ledger-prepared/docs/SDK11-OWN-ROUTE-CONTRACT.json",
+      "sha256": "73d7995402aa1d3c1d38cae1b9e5f73f6cdedd8fecb8bfca44355348f985a603",
+      "bytes": 4054
+    },
+    {
+      "path": ".local/ledger-prepared/docs/SDK11-SOURCE-PINS.json",
+      "sha256": "760a0359c1f60d6df096ae7d0f625cb9512dbbc60071b44c6ee8350aa7d81363",
+      "bytes": 18950
+    },
+    {
+      "path": ".local/ledger-prepared/docs/SDK11_SHARED_INPUT_INTERFACE.json",
+      "sha256": "eca0dd5cfe425623119aff5b05dcf70c881ce2c23414be48fb7a74920c2f89d9",
+      "bytes": 5484
+    },
+    {
+      "path": ".local/ledger-prepared/licenses/Microsoft.NETCore.App.Runtime.win-x64-LICENSE.TXT",
+      "sha256": "d7a68596ab69b06f51ca278a6545148e4269a9381c26d597c13df5d88e08cf5b",
+      "bytes": 1139
+    },
+    {
+      "path": ".local/ledger-prepared/licenses/Microsoft.NETCore.App.Runtime.win-x64-THIRD-PARTY-NOTICES.TXT",
+      "sha256": "e3a241a6cf35167d82bf7e081de9641c59d10d2dbd8824409817bed31980d407",
+      "bytes": 93617
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/LICENSE.md",
+      "sha256": "8078b0829d6c3e9ecde2f003e1966e4cad3efc6e7a640efbab0313cc166b1af1",
+      "bytes": 1079
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/package.json",
+      "sha256": "b513306bd125bc8ffbc519d68a59bfdbc7e03d4e9a360c04cec132799669e3bf",
+      "bytes": 3201
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/README.md",
+      "sha256": "d90a64d2f0381847976e72c3b143220f329903e9cede731e21ee5b667d152d5d",
+      "bytes": 9257
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/index.d.ts",
+      "sha256": "1decd2094835e939269d137c31570d789f9d190cd40d520f18df46dc98e6d474",
+      "bytes": 4196
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/types.d.ts",
+      "sha256": "b610c40048992e8608916a8ac30de735c514a1f9208853da89b316e386914fad",
+      "bytes": 27028
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/index.js",
+      "sha256": "f198638529597ab18dc3d2799f362106121f90cf0b0c43e75c3dffa5cc6b8590",
+      "bytes": 2376
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/jwk/embedded.js",
+      "sha256": "449f2b08f47d006a4b937201692b7a830c9e9ac785e82073c1f6f9792642f91d",
+      "bytes": 1134
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/jwk/thumbprint.js",
+      "sha256": "c63aa916d733cee3a3c21932cd0b207e3623214c4bfe3e5a6662ed9ea6ec4b78",
+      "bytes": 2739
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/jwks/local.js",
+      "sha256": "539d24547c9131739064b17c21b20d299428238127ea5c9d741ac1f6e724a64d",
+      "bytes": 2855
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/jwks/remote.js",
+      "sha256": "78549b3d23a35eb9ef3474cfe923c0a2794311de3e4ae9212aa26cc306a5d91b",
+      "bytes": 4446
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/jwt/decrypt.js",
+      "sha256": "233bb797f9239582ada83fac5723c818dfa0f24e9a864680759df5f2bb5b260c",
+      "bytes": 841
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/jwt/encrypt.js",
+      "sha256": "383146288cf146fb51afb21a533732f0ac650db4e3482cc44e685a17fbbc64df",
+      "bytes": 1833
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/jwt/sign.js",
+      "sha256": "31a499b2b08c4143c1747fa101936fa58ed21da6b147056ce2fce5870cb460ca",
+      "bytes": 739
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/jwt/unsecured.js",
+      "sha256": "33695f71e704e945d5897a227c01d5d8f45210722650c03bf111b24ba86b6e16",
+      "bytes": 1646
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/jwt/verify.js",
+      "sha256": "e015a18744717762a1f138d0f0a88a40d3b660bc46f76ddf8309b32987175bef",
+      "bytes": 534
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/key/export.js",
+      "sha256": "634aee75fbdabbffb73d439ae63305ad043a268354ecf53426b827ba3f81cfb7",
+      "bytes": 1120
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/key/generate_key_pair.js",
+      "sha256": "97e4e5b66af75700da10fc5807471636b633d7c72c65a7fe50980c4a3a2c6c74",
+      "bytes": 1645
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/key/generate_secret.js",
+      "sha256": "eadcae7108774b03a6a9b5bb2ed22f25496dcda2e491c2fd3f8e71781f1bc260",
+      "bytes": 1313
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/key/import.js",
+      "sha256": "ab2f57a9db99e8d48451a8d0a8adf75379381f65b0e3e28ba6c02aa5bb3ee5fa",
+      "bytes": 2279
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/lib/asn1.js",
+      "sha256": "b67f65067322baf007226faf96ddba521d19558d4ec946a8d0e3399740e754ca",
+      "bytes": 5872
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/lib/buffer_utils.js",
+      "sha256": "3bfbd2a1323e8456ad87fb0479831e69a0d957b9208fb8de76d82ac56cdf42fc",
+      "bytes": 2751
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/lib/content_encryption.js",
+      "sha256": "542c666b0d9fa8f8efd3e03fe5f71c7abf74ee11e8db35a517de51353e7e317e",
+      "bytes": 4308
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/lib/deflate.js",
+      "sha256": "d7da65e5db6a9f236d3a77d2d413e3c105f5e5fd5f4c91c7ce50b575ffa0a245",
+      "bytes": 1644
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/lib/jwe_algorithms.js",
+      "sha256": "d41562ff2ccc3599f7189384653fbcd1ff68babd475fe99e31eccb61706abd47",
+      "bytes": 3326
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/lib/jwe_decrypt.js",
+      "sha256": "badfd053315cd865510c56d51a7f7e0d36f552e53d8fd7c52bd931f4d2b48e6a",
+      "bytes": 9386
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/lib/jwe_encrypt.js",
+      "sha256": "82553744c97743eab641001977d77b45c6a276b665ab6e00636dff522d0a53b9",
+      "bytes": 6029
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/lib/jws_algorithms.js",
+      "sha256": "51fda5def135c451b291193518157c842555c2c37a8f20c598e5cc27436ba544",
+      "bytes": 1762
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/lib/jws_sign.js",
+      "sha256": "d4daec77131ba4abacd0207377bc5de7007025028004ce5879d90162337795c0",
+      "bytes": 2904
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/lib/jws_verify.js",
+      "sha256": "8b2e83cce30134f660a1ea96cbaba78f1877477f331ff6d71518e930a2e35842",
+      "bytes": 5685
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/lib/jwt_claims_set.js",
+      "sha256": "aa6007b93c6aaeea874cac78c5daaedddb9d91871b2aaaa6fbde9a1a8252b09d",
+      "bytes": 7708
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/lib/key.js",
+      "sha256": "8153e55e71acf46276745e5e2c66fd577ca7db3229cbdeb51e3ec150389c7f22",
+      "bytes": 7973
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/lib/key_algorithm.js",
+      "sha256": "4ef0b80292076659b054313f70eeef81cd7df01e2ec9988c24552206bc42cc07",
+      "bytes": 517
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/lib/key_descriptor.js",
+      "sha256": "80ae05a1fc41271a29dbd5ab717255a1255ee0ac43b6820853d2f338d9e74b46",
+      "bytes": 167
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/lib/key_management.js",
+      "sha256": "252ca69bf1079a66b3c7e89b6029e6162bf50cb5aaa869b3cddfc0d66dad0663",
+      "bytes": 11027
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/lib/validate.js",
+      "sha256": "2bfc6cf900868bd5e53582d1ffc979959d4f73a0f0e15a91109b86d393572003",
+      "bytes": 4777
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/util/base64url.js",
+      "sha256": "9c9c168e24c5be2db20956262065b94556de959e5dcc62430e31a0f57f821691",
+      "bytes": 490
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/util/decode_jwt.js",
+      "sha256": "c1698d7e962f9e1c182e98241e02bce8d0b186fa5e1e3f12a80ecb9681e7125d",
+      "bytes": 1145
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/util/decode_protected_header.js",
+      "sha256": "7f17b35289f4837b646edd06096edb15d1ef6ac56d300aff63a6f40a934764f5",
+      "bytes": 771
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/util/errors.js",
+      "sha256": "9bb7503fd84d5387677f1b917969cdf7c20482c3d86e92e64972bc83938b95f8",
+      "bytes": 3305
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/jws/compact/sign.js",
+      "sha256": "09450f2b3763b531d28bec9796d2f3ff0064c7b07dde15f7d1e1e7693e2ec12a",
+      "bytes": 702
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/jws/compact/verify.js",
+      "sha256": "6d1109739b895858c7006d02ef91f8b13ce5ae8c91996d1f1c0b57c1ab33c398",
+      "bytes": 243
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/jws/flattened/sign.js",
+      "sha256": "01cb90bcf39d8aa9bcf6d3efd36f5b80c112e547ef5448d7512b7aafa72bb6dd",
+      "bytes": 757
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/jws/flattened/verify.js",
+      "sha256": "ff23003a7b0a4d8a7add2cd8b13b72393b863f6f251ddd814f08d69b35be3b2e",
+      "bytes": 538
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/jws/general/sign.js",
+      "sha256": "11a7de8f3359584c0c283cdedb14fb841461675b37d1ed1de810c9efc3469561",
+      "bytes": 1943
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/jws/general/verify.js",
+      "sha256": "97a9800863fd8702875e14a51ef0669c6acd7f40efe8916336c452c91e4b875b",
+      "bytes": 1953
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/jwe/compact/decrypt.js",
+      "sha256": "c08202f5114caee270bcaa0ed3e119acb241f88d51c6d65a34a1fd6a3353cd2a",
+      "bytes": 217
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/jwe/compact/encrypt.js",
+      "sha256": "8db8eb9fa34a0187c0ff26e04c37024af421f2f265255d60a01c0edf416f2f85",
+      "bytes": 978
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/jwe/flattened/decrypt.js",
+      "sha256": "4964d31fafb143a8f15cf4820214b268706dbbd569bdedaa9b24a11520f6c6b2",
+      "bytes": 659
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/jwe/flattened/encrypt.js",
+      "sha256": "e1fe288a34aae4938dbdd13b86e33e54fef9ff3f3c55a2354ab9d7b5665d1e92",
+      "bytes": 1369
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/jwe/general/decrypt.js",
+      "sha256": "47933e04705964b3b20b17bf29bf466adbd16741e81a987caf24047489001f0f",
+      "bytes": 1811
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/webapi/jwe/general/encrypt.js",
+      "sha256": "539cecb9802acbc298b9f8cfe1f558d9f11a8674cbbd95b4ec662cbf94613414",
+      "bytes": 4412
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/jwk/embedded.d.ts",
+      "sha256": "3be6e994180df1fa1a57706eb9070f905b88a31133ad962052685c6d864f986d",
+      "bytes": 576
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/jwk/thumbprint.d.ts",
+      "sha256": "b53e6017f30437096813ba5b191ba8f207cc68b5c49fc7d5c373a5977eb3b227",
+      "bytes": 772
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/jwks/local.d.ts",
+      "sha256": "8ee019582cfb775345530144dcefa2a1b9bd3b97e24d3b031cdf199cf3d885ff",
+      "bytes": 816
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/jwks/remote.d.ts",
+      "sha256": "589cce09cb9171d4291f410f6a7663958f49ed23b59e535d8723f5ee520c2992",
+      "bytes": 3907
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/jwt/decrypt.d.ts",
+      "sha256": "a0ed373095c796e2bd8cece0704b2f3c2344bc5de42fc5333f92f94e9e981126",
+      "bytes": 3326
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/jwt/encrypt.d.ts",
+      "sha256": "a6e2471321693a320be475517bfe34693aee5e776623b39e2d65ad1ec61c68a3",
+      "bytes": 2479
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/jwt/sign.d.ts",
+      "sha256": "743f4591119ffdfa7c90297af7aa617d887b45d9d803188749b916553f16538c",
+      "bytes": 902
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/jwt/unsecured.d.ts",
+      "sha256": "49c22d8554467ebcabc59a63d6aff38cfb6f7fefae09a076d9f23669e4476131",
+      "bytes": 1376
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/jwt/verify.d.ts",
+      "sha256": "7d52f8610ba3907f7c13392a1a7b0abf81c7ddc1a88b23d72c3053a21581b60d",
+      "bytes": 3221
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/key/export.d.ts",
+      "sha256": "b3f84b26ba193ac2bc1c7b763fb27872d5d203a835d558208cde67111045a581",
+      "bytes": 661
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/key/generate_key_pair.d.ts",
+      "sha256": "28c819853632e67bfcefaa28284cc903a097d91ac8a363e7e0130029f9652525",
+      "bytes": 1668
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/key/generate_secret.d.ts",
+      "sha256": "2f02419c9c770e6db38f361c0a6baeced4a84024e3c3af6ae30740c0c77e3a2a",
+      "bytes": 1785
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/key/import.d.ts",
+      "sha256": "628ca54de58a9b32d40fdfb0bd36055bb8ac8856d9c97b6f3e6fbd38dad69d0e",
+      "bytes": 3291
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/util/base64url.d.ts",
+      "sha256": "5191f81538f064a1a28b0b59b413f4435e71421168fea5e0afb5ebd5ed41a265",
+      "bytes": 619
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/util/decode_jwt.d.ts",
+      "sha256": "0e4ce4a9164bf67596140289ead94c6328839aa770d3d5fd150f555f90b3e0f8",
+      "bytes": 657
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/util/decode_protected_header.d.ts",
+      "sha256": "e2a3ee25f43d163379f1fb2ea7ae3bba1703c8e08f6723eb7c3ece5122de34f8",
+      "bytes": 532
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/util/errors.d.ts",
+      "sha256": "956e8af41b74a382beb0e71f43c8c0520069c52ef42b1437e8f56038ce3d29ca",
+      "bytes": 7916
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/jws/compact/sign.d.ts",
+      "sha256": "1b29a0bd51632ece118e300324f40896558c4583da5c61d33a75b03a7366744c",
+      "bytes": 836
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/jws/compact/verify.d.ts",
+      "sha256": "6a66de4cd57759b09ded4d711ac213e94e976ae978b57040772e870455ef6974",
+      "bytes": 1700
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/jws/flattened/sign.d.ts",
+      "sha256": "68da9ae2195c7af081edcec6e751c1ee0ad146883ca52f1418068a4aad1a92a6",
+      "bytes": 1003
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/jws/flattened/verify.d.ts",
+      "sha256": "2aa9b75072f6458ebd66193970cf4113f0808255fd715eef43da7d7f83e1968e",
+      "bytes": 1737
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/jws/general/sign.d.ts",
+      "sha256": "ae50d965910ca06f9f8f47b3b0fbf38064a0581a8263f0cbd41920544b72f93a",
+      "bytes": 1795
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/jws/general/verify.d.ts",
+      "sha256": "1c72a1be65597024dc79c0e88c7bc15388abe31ee22e0a9b45bbcbd63892b52c",
+      "bytes": 2048
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/jwe/compact/decrypt.d.ts",
+      "sha256": "5ca068709e941dc06beaa00f712f43bb19e2e078d89d037a5610b031ce376a71",
+      "bytes": 1593
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/jwe/compact/encrypt.d.ts",
+      "sha256": "b08c258c8c3883ebc690fb0f066a5e24fa9d36d404de110c8c6f8af209622553",
+      "bytes": 1688
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/jwe/flattened/decrypt.d.ts",
+      "sha256": "67716f950a2aba6f3fb6942a3982c9ff549d3e07ac61d3379ff1331089c0d54c",
+      "bytes": 1624
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/jwe/flattened/encrypt.d.ts",
+      "sha256": "518e83b8718cd5514e7c1f7fb27e720e5396e383f46d3e047b2befbcc119ad21",
+      "bytes": 2167
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/jwe/general/decrypt.d.ts",
+      "sha256": "0a883b311f8cb604d6536cd74a25dd4de8b43f3a670e8b2cce69b6dc7c20fdc6",
+      "bytes": 1847
+    },
+    {
+      "path": "vendor/g6/node_modules/jose/dist/types/jwe/general/encrypt.d.ts",
+      "sha256": "3f1ab87f163cb39a13aed7c93cab4dfc4ece2cbfaa8b504d7986f9b688df83b5",
+      "bytes": 2401
+    }
+  ],
+  "scope": "Public producer native artifacts and MIT jose; restore to these relative paths, then verify before use."
+}

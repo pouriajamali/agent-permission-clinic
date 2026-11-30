@@ -1,0 +1,86 @@
+[
+  {
+    "path": "vendor/g2/adapters/lab_budget.py",
+    "sha256": "d2dafea4a64ae0c0a9dc76445bb0f8c7c5ba6ce021446f4548765c077cbfc0fd",
+    "producer": "g2",
+    "commit": "c2b4c96a7d19990fd4dab9cf779fa3395bf2dd02"
+  },
+  {
+    "path": "vendor/g2/LICENSE",
+    "sha256": "64a019c3d9ae2e3f44fa8e3de6f91fd762ca917cbad6339401baace445f7ff83",
+    "producer": "g2",
+    "commit": "c2b4c96a7d19990fd4dab9cf779fa3395bf2dd02"
+  },
+  {
+    "path": "vendor/g2/contracts/cmp02-v1/intent.schema.json",
+    "sha256": "d433ef78942529d71cdb8c03eb776d3d9d39fafcc6f1809967ee3707e692325a",
+    "producer": "g2",
+    "commit": "c2b4c96a7d19990fd4dab9cf779fa3395bf2dd02"
+  },
+  {
+    "path": "vendor/g2/contracts/cmp02-v1/manifest.json",
+    "sha256": "a382f393055df82526cf8c24041eda90781e948b98f8f0bb83fe8eab209c738c",
+    "producer": "g2",
+    "commit": "c2b4c96a7d19990fd4dab9cf779fa3395bf2dd02"
+  },
+  {
+    "path": "vendor/g2/contracts/cmp02-v1/manifest.sha256",
+    "sha256": "f92fb87113e67beb188b08918fc4e68f5b36e7cdb7a8457dfb107ca7932cec4c",
+    "producer": "g2",
+    "commit": "c2b4c96a7d19990fd4dab9cf779fa3395bf2dd02"
+  },
+  {
+    "path": "vendor/g2/contracts/cmp02-v1/README.md",
+    "sha256": "a431b3244df5c60b9bdc309fbb52274f7c20730534da5f3f9030bc5bf7b0e934",
+    "producer": "g2",
+    "commit": "c2b4c96a7d19990fd4dab9cf779fa3395bf2dd02"
+  },
+  {
+    "path": "vendor/g2/contracts/cmp02-v1/receipt.schema.json",
+    "sha256": "2646da51f321e0964135de27ee8803684b3eb1019389c53d11b0addd18ac9b35",
+    "producer": "g2",
+    "commit": "c2b4c96a7d19990fd4dab9cf779fa3395bf2dd02"
+  },
+  {
+    "path": "vendor/g2/contracts/cmp02-v1/examples/negative-wire-vectors.json",
+    "sha256": "05660368f14599d4078c9795fa0e14d5153ae33b4a0c548855472c61ce29f385",
+    "producer": "g2",
+    "commit": "c2b4c96a7d19990fd4dab9cf779fa3395bf2dd02"
+  },
+  {
+    "path": "vendor/g2/contracts/cmp02-v1/examples/positive-negative-transcript.json",
+    "sha256": "18158972a4aee5388b262967b57e63e22a94e7da6059b104e851e1e267f0a213",
+    "producer": "g2",
+    "commit": "c2b4c96a7d19990fd4dab9cf779fa3395bf2dd02"
+  },
+  {
+    "path": "vendor/g6/src/profile.mjs",
+    "sha256": "7bebe2c8c59edae4dec47c4d83010830b95c639abbd9370aaed3ef1182b62a63",
+    "producer": "g6",
+    "commit": "36f2cb3cb08e5a594cc0b34e7568f60d5cebdaa8"
+  },
+  {
+    "path": "vendor/g6/src/fixtures.mjs",
+    "sha256": "51bdd138e72abf60f5eb23ce7c4cb5e0c3c7d995dced8fc5340eb24b8b6c2073",
+    "producer": "g6",
+    "commit": "36f2cb3cb08e5a594cc0b34e7568f60d5cebdaa8"
+  },
+  {
+    "path": "vendor/g6/package.json",
+    "sha256": "78e4a2f64e2c60feac4e52fa8818f7aad05a28405cf0afbc3dfd98063bbcfb98",
+    "producer": "g6",
+    "commit": "36f2cb3cb08e5a594cc0b34e7568f60d5cebdaa8"
+  },
+  {
+    "path": "vendor/g6/package-lock.json",
+    "sha256": "e8ac3f3eb558698bcbdf2c7cc7874c79a62e3108d765ecbdce67f0eb95416795",
+    "producer": "g6",
+    "commit": "36f2cb3cb08e5a594cc0b34e7568f60d5cebdaa8"
+  },
+  {
+    "path": "vendor/g6/LICENSE",
+    "sha256": "b34e7fbb84f8fbb6b46d430ea664b0fd77289a3ac85067a608a054950c556ce1",
+    "producer": "g6",
+    "commit": "36f2cb3cb08e5a594cc0b34e7568f60d5cebdaa8"
+  }
+]
