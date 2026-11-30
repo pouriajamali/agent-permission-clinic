@@ -35,8 +35,18 @@ def main():
                   failures=[dict(test=str(t), trace=trace) for t, trace in result.failures],
                   errors=[dict(test=str(t), trace=trace) for t, trace in result.errors],
                   successful=result.wasSuccessful(),
+                  coverage={
+                      "core": "Synthetic SYN/credit decisions and same-SQLite effect/concurrency/crash profile.",
+                      "consumer_acceptance": {
+                          "CMP-02": "lab-budget-recovery-v1/1.0, LAB/scale2; pinned G2 Budget/NativeLab",
+                          "CMP-06": "vc-jws-eddsa-receipt/0.1.0; service-receipt/0.1.0; pinned G6 verifier and jose6.2.18",
+                          "interpretation": "Scoped acceptance tests; see actual passed/failures/errors, not a blanket compatibility certification."
+                      }
+                  },
                   limits=["Abrupt process-exit crash injection, not physical power loss or filesystem fault injection.",
-                          "Local SQLite synthetic effects only; no external-effect atomicity or upstream compatibility claim."])
+                          "Integrated acceptance is limited to the pinned producer versions and synthetic LAB profile.",
+                          "Three independent databases; no global transaction or external-wallet atomicity.",
+                          "No general upstream-version compatibility or production security certification."])
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     return 0 if result.wasSuccessful() else 1

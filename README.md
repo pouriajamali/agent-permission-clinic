@@ -8,18 +8,42 @@ Status: version0.2 adds real CMP-02/CMP-06 consumer integration and local AI eva
 
 Owner policy, 23 November 2026: all new CI/hosted workflow runs are prohibited. The former workflow is preserved in [the disabled archive](docs/disabled-workflows/README.md), outside the active workflow directory. Previous CI results are historical evidence only. Validation now uses the local commands below; do not restore or dispatch the archived workflow.
 
-Requires Python 3.11 or newer and its standard library; no installation, wallet, account or network calls.
+### Independent core: Python standard library
+
+The SYN/credit decision runner, core storage demo and core tests require Python 3.11 or newer with SQLite support. They do not require Node, .NET, jose, native producer artifacts, an account or a wallet.
 
 ```sh
 python -m clinic
-python -m unittest discover -s tests -v
+python -m unittest discover -s tests -p test_policy.py -v
+python -m unittest discover -s tests -p test_runner.py -v
+python -m unittest discover -s tests -p test_storage.py -v
 python tools/build.py
 python -I dist/agent-permission-clinic.pyz
 python -I dist/agent-permission-clinic.pyz --storage-demo local-results/demo
-python tools/verify.py --output local-results/tests.json
 ```
 
 The report lists each case's expected/actual reason and policy revision, plus bypass and false-rejection counts. Exit status 0 means all supplied expectations matched; 1 means a mismatch; 2 means invalid input. Use `--output report.json` or `--corpus custom.json`. Duplicate JSON keys are rejected. The corpus digest covers canonical sorted compact ASCII JSON, independent of file line endings. The initial corpus has 28 manually specified synthetic cases. The runner reports policy decisions; it does not move assets. Build produces an allowlisted deterministic zip application, runnable from a fresh directory without this source tree.
+
+### Full suite: core plus pinned consumer acceptance
+
+Full discovery also loads `test_integrated.py`. The accepted runtime is Windows x64, Python3.13, Node22.14.0, jose6.2.18 and the G2 .NET10 wrapper (built with SDK10.0.303), together with the pinned self-contained native Ledger11.0.0 runtime. SDK11 is not required. Restore the already prepared producer artifacts into these repository-relative paths before running the full suite:
+
+| Accepted offline producer files | Destination in this checkout |
+| --- | --- |
+| G2 prepared `artifacts/package` wrapper files, including TraceCli.dll and its runtime/dependency metadata | `.local/native-cli/` |
+| G2 verified `.local/dependencies/ledger-prepared` tree | `.local/ledger-prepared/` |
+| G6 installed jose6.2.18 package matching its lockfile | `vendor/g6/node_modules/jose/` |
+
+Copy these trees from the accepted G2/G6 handoff or existing prepared delivery into your own checkout, preserving relative contents; do not write into producer directories. Verify every supplied file against `vendor/runtime-lock.json` and the vendored source against `vendor/pins.json` using the first command below. A public source checkout alone does not contain these native binaries or installed jose. Nothing in these commands downloads or installs dependencies. See [delivery, dependency pins and reproduction](docs/delivery-0.2.md) for the exact producer versions, trust boundary and recovery semantics.
+
+```sh
+python tools/check_runtime.py
+python tools/verify.py --output local-results/tests.json
+# Alternative full-suite entry point, with the same dependencies:
+python -m unittest discover -s tests -v
+```
+
+The full suite covers the synthetic core and limited G3 consumer acceptance of CMP-02 `lab-budget-recovery-v1/1.0` (LAB/scale2) and CMP-06 `vc-jws-eddsa-receipt/0.1.0`, receipt `service-receipt/0.1.0`. It does not certify arbitrary upstream versions or production compatibility. Three independent databases do not provide global atomicity. The core zip is not a self-contained distribution of the native integrated runtime.
 
 ## One scenario
 
@@ -31,7 +55,7 @@ The actor is an identifier supplied by a trusted local test driver. No authentic
 
 The untrusted input is the tool request. The trusted computing base is the local runner, its policy implementation, SQLite and the operator's control of the database and clock. No prompt or model response grants permission.
 
-The enforcement point will be the storage transaction that checks the current permission, its revision, request identity and remaining quota, and inserts the reservation. Synthetic execution must recheck authorization and revision in a transaction that inserts a unique synthetic effect and consumes the reservation atomically. No external wallet is invoked. Checking policy and then independently sending a transaction would not satisfy this boundary.
+The core enforcement point is the storage transaction that checks the current permission, its revision, request identity and remaining quota, and inserts the reservation. Synthetic execution rechecks authorization and revision in a transaction that inserts a unique synthetic effect and consumes the reservation atomically. The integrated LAB path additionally uses the two producer databases with conservative recovery; that path is not globally atomic. No external wallet is invoked. Checking policy and then independently sending a transaction would not satisfy this boundary.
 
 | Threat | Required observation |
 | --- | --- |
@@ -61,7 +85,7 @@ The scoped gap is a reproducible, secret-free local contract test with paired au
 
 ## Phase gates
 
-P0 defines one actor/tool, authority owner, enforcement, rollback/revoke and this bounded gap. P1 adds independent expected results for allowed/denied pairs. P2 delivers an offline runner and fresh-install demo. P3 binds quota and service claims through versioned consumer contracts with CMP-02 (owned externally by G2) and CMP-06 (owned externally by G6). P4 compares model-assisted suggestions with a deterministic baseline using fixed budgets and held-out cases; a negative result or deferred experiment is recorded honestly. P5 tests process concurrency and crash/restart at the storage boundary. P6 requires an externally requested adapter, contract tests, policy migration and review. P0/P1/P2 are verified in their stated scope; P3/P4/P6 retain the gates in the integration document. P5 evidence is limited to the SQLite synthetic profile.
+P0/P1 retain the threat model and independent allow/deny cases. P2 delivers the offline runner and scoped CLI. P3 now consumes both pinned producer contracts in G3's LAB path. P4 records an actual fixed-budget local-model comparison, including its negative result. P5 covers core SQLite concurrency/crash tests and selected integrated recovery boundaries across three databases. P6 delivers versioned adapter tests, pins and migration/reproduction guidance. External usage, demand, third-party review and production readiness remain unobserved. The earlier P3/P4 deferrals in [the historical integration-gates snapshot](docs/integration-gates.md) are superseded by [delivery0.2](docs/delivery-0.2.md), not current blockers.
 
 ## Storage profile
 
@@ -71,7 +95,7 @@ The process tests synchronize actual spawned workers, exercise over-quota and le
 
 Storage semantics follow [SQLite transaction control](https://www.sqlite.org/lang_transaction.html) and [rollback-mode atomic commit assumptions](https://www.sqlite.org/atomiccommit.html). Changing to WAL, another database, an external wallet or another filesystem needs its own profile and evidence.
 
-The first adapters are fakes. Shared contracts are fixtures until their owners publish compatible versions. A synthetic local stand-in is not a verified implementation of an upstream shared component. Integration does not require six running services. See [current integration and AI gates](docs/integration-gates.md); no unverified gate is implied complete.
+The tool effect remains synthetic. Version0.2 consumes the actual pinned G2 budget/native journal and G6 signature verifier; those producer components are not replaced by fake compatibility claims. Acceptance is limited to the documented versions and LAB profile, and integration does not require six running services. Signature validity and output binding do not establish service execution or quality.
 
 ## Publication boundary
 
