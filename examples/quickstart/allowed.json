@@ -1,0 +1,36 @@
+{
+  "profile": "clinic-synthetic-v1",
+  "provenance": "New synthetic quickstart fixture authored by Pouria Jamali; decision replay only, no real tool or money.",
+  "cases": [
+    {
+      "id": "quickstart-allowed",
+      "request": {
+        "request_id": "quickstart-call",
+        "permission_id": "permit-1",
+        "actor": "agent-A",
+        "tool": "synthetic-transfer",
+        "asset": "SYN",
+        "unit": "credit",
+        "destination": "merchant-A",
+        "amount": 1
+      },
+      "policy": {
+        "permission_id": "permit-1",
+        "actor": "agent-A",
+        "tool": "synthetic-transfer",
+        "asset": "SYN",
+        "unit": "credit",
+        "destination": "merchant-A",
+        "per_request": 6,
+        "quota": 10,
+        "expires_at": 2000,
+        "revision": 1,
+        "active": true
+      },
+      "now": 1000,
+      "spent": 0,
+      "reserved": 0,
+      "expected": "ALLOW"
+    }
+  ]
+}

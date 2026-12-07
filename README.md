@@ -2,6 +2,28 @@
 
 Replay authorized and denied agent tool calls against an explicit enforcement boundary, including open spending commitments.
 
+Authored and maintained by Pouria Jamali. [MIT license](LICENSE); existing dependency notices are preserved.
+
+## Quickstart: two offline policy decisions
+
+From the root of an extracted source checkout, use Python 3.11 or newer with its standard-library `sqlite3` module (validated with Python3.13.1). No pip install, Node, .NET, native artifacts, account or secret is needed for these examples.
+
+```sh
+python -m clinic --corpus examples/quickstart/allowed.json
+python -m clinic --corpus examples/quickstart/denied.json
+```
+
+Both fixtures describe a hypothetical `agent-A` call to `synthetic-transfer` for **1 SYN credit** at logical time1000. The grant permits `merchant-A`, has a per-call cap6, total quota10 and expiry2000. Only the requested destination changes: `merchant-A` is allowed; `merchant-B` is rejected. Expected results (selected fields of each JSON report):
+
+| Command / fixture | `mode` | `cases` | `traces[0].actual` | `traces[0].match` | `mismatches` |
+| --- | --- | --- | --- | --- | --- |
+| `allowed.json` | `policy-decision-only` | 1 | `ALLOW` | true | 0 |
+| `denied.json` | `policy-decision-only` | 1 | `DESTINATION` | true | 0 |
+
+`DESTINATION` means the requested destination differs from the grant's allowed destination. **Both commands exit0** because their independently specified expectations match; exit0 does not mean the request was allowed. These commands only replay synthetic policy inputs locally: they do not execute a tool, reserve funds, contact a network service or transfer money. An `ALLOW` decision alone is not enforcement.
+
+For the real **CMP-02/CMP-06 consumer path**, use the separate [full-suite prerequisites and runtime-copy guide](#full-suite-core-plus-pinned-consumer-acceptance) and [versioned integration/recovery guide](docs/delivery-0.2.md). That path needs the pinned producer runtime and verifier; the two quickstart examples do not load them. More core commands and tests appear under [Run offline](#run-offline).
+
 Status: version0.2 adds real CMP-02/CMP-06 consumer integration and local AI evaluation; see [current delivery, recovery and reproduction](docs/delivery-0.2.md). Earlier deferrals below are historical roadmap context superseded by that delivery. This is an educational conformance harness, not a wallet, a security audit, or production protection.
 
 ## Run offline
