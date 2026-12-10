@@ -1,6 +1,21 @@
 # Agent Permission Clinic
 
-Replay authorized and denied agent tool calls against an explicit enforcement boundary, including open spending commitments.
+**Make an agent's permission boundary visible before connecting a real tool.** Replay allow/deny cases, inspect the exact reason, and test how open spending commitments affect admission.
+
+For developers testing agent/tool integrations and reviewers checking where a policy decision becomes an enforced effect.
+
+[Run the offline demo](#quickstart-two-offline-policy-decisions) · [Integration and recovery guide](docs/delivery-0.2.md) · [Threat model](#threat-model-and-enforcement) · [Contribute a case](CONTRIBUTING.md)
+
+![Two synthetic policy requests share the same grant for agent-A, synthetic-transfer and 1 SYN credit. merchant-A is allowed; merchant-B is denied with reason DESTINATION. The diagram shows local decisions, not tool execution.](docs/images/permission-boundary.svg)
+
+*The two cases below differ only in destination. Both are local policy replay; an ALLOW result does not execute a tool or move money.*
+
+| Start with | Inspect | Go deeper |
+| --- | --- | --- |
+| Two Python-only fixtures | Expected/actual reasons and mismatch counts | Shared quota, crash recovery and pinned signed-receipt verification |
+| No account, secret or package install | A rejected case can be a passing conformance test | Integrated LAB profile has separate runtime prerequisites |
+
+Current source: **0.2.0**, with the quickstart and documentation updates in this repository. The runnable demo is the offline Quickstart, not a hosted service; no GitHub Release or packaged native download is claimed. This is an educational conformance harness, not a production security certification. Independent external adoption and AI advantage are not established.
 
 Authored and maintained by Pouria Jamali. [MIT license](LICENSE); existing dependency notices are preserved.
 
@@ -122,3 +137,9 @@ The tool effect remains synthetic. Version0.2 consumes the actual pinned G2 budg
 ## Publication boundary
 
 Only newly authored code, docs and synthetic cases belong here. No employer code, account, private source snapshot, resume, raw ledger or secret is required. Live wallets, money, third-party attack testing, paid infrastructure and outreach are outside this harness. No AI advantage, production security, independent adoption or market demand is established.
+
+## Feedback, contributions and security
+
+Use [GitHub Issues](https://github.com/pouriajamali/agent-permission-clinic/issues) for non-sensitive questions and reproducible harness bugs. Include the source commit, profile/version, synthetic input, expected/actual result and local command. See [CONTRIBUTING](CONTRIBUTING.md) for case contributions; the full-suite runtime prerequisites above also apply to its test command. Do not include credentials, real account data or third-party attack details.
+
+Security-reporting limitation, checked 10 December 2026: [the repository security page](https://github.com/pouriajamali/agent-permission-clinic/security) shows private vulnerability reporting disabled. No verified private contact is currently published for this project. Do not post sensitive vulnerability details in public Issues; a private reporting route still needs maintainer configuration before confidential reports can be accepted. No response-time guarantee, supported-version policy or production security support is promised. The documented 0.2.0 LAB profiles describe the tested scope only.

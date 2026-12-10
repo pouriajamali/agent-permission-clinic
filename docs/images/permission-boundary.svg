@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="410" viewBox="0 0 960 410" role="img" aria-labelledby="title desc">
+  <title id="title">One grant, two destinations: the Agent Permission Clinic quickstart</title>
+  <desc id="desc">An offline grant permits merchant-A. A request to merchant-A returns ALLOW; an otherwise identical request to merchant-B is denied with DESTINATION. Neither decision executes a tool.</desc>
+  <!-- Original diagram by Pouria Jamali; MIT, like the repository. No external assets. -->
+  <rect width="960" height="410" rx="18" fill="#f3f6fa"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#162b43">
+    <text x="30" y="43" font-size="32" font-weight="700">One grant. Two destinations.</text>
+    <text x="30" y="70" font-size="20">Grant permits merchant-A; the amount fits the quota.</text>
+    <rect x="30" y="90" width="900" height="54" rx="10" fill="#162b43"/>
+    <text x="50" y="124" font-size="24" fill="#ffffff">agent-A · synthetic-transfer · 1 SYN credit · permit-1</text>
+    <rect x="30" y="170" width="330" height="76" rx="10" fill="#ffffff" stroke="#b5c3d2" stroke-width="2"/>
+    <text x="48" y="216" font-size="25">Request: merchant-A</text>
+    <path d="M374 208 H414 M403 197 L414 208 L403 219" fill="none" stroke="#146b4d" stroke-width="3"/>
+    <rect x="430" y="170" width="500" height="76" rx="10" fill="#e0f4e9" stroke="#146b4d" stroke-width="2"/>
+    <text x="450" y="202" font-size="28" font-weight="700" fill="#10503c">ALLOW</text>
+    <text x="450" y="230" font-size="21">Matches the grant destination</text>
+    <rect x="30" y="268" width="330" height="76" rx="10" fill="#ffffff" stroke="#b5c3d2" stroke-width="2"/>
+    <text x="48" y="314" font-size="25">Request: merchant-B</text>
+    <path d="M374 306 H414 M403 295 L414 306 L403 317" fill="none" stroke="#a13237" stroke-width="3"/>
+    <rect x="430" y="268" width="500" height="76" rx="10" fill="#fce8e9" stroke="#a13237" stroke-width="2"/>
+    <text x="450" y="300" font-size="27" font-weight="700" fill="#86252b">DENY · DESTINATION</text>
+    <text x="450" y="328" font-size="21">Outside the grant destination</text>
+    <text x="30" y="385" font-size="22">Local policy replay only · no tool call or money transfer</text>
+  </g>
+</svg>
