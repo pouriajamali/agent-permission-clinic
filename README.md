@@ -1,5 +1,7 @@
 # Agent Permission Clinic
 
+Maintained by [Pouria Jamali](https://github.com/pouriajamali) · [Security](SECURITY.md)
+
 **Make an agent's permission boundary visible before connecting a real tool.** Replay allow/deny cases, inspect the exact reason, and test how open spending commitments affect admission.
 
 For developers testing agent/tool integrations and reviewers checking where a policy decision becomes an enforced effect.
@@ -142,4 +144,4 @@ Only newly authored code, docs and synthetic cases belong here. No employer code
 
 Use [GitHub Issues](https://github.com/pouriajamali/agent-permission-clinic/issues) for non-sensitive questions and reproducible harness bugs. Include the source commit, profile/version, synthetic input, expected/actual result and local command. See [CONTRIBUTING](CONTRIBUTING.md) for case contributions; the full-suite runtime prerequisites above also apply to its test command. Do not include credentials, real account data or third-party attack details.
 
-Security-reporting limitation, checked 10 December 2026: [the repository security page](https://github.com/pouriajamali/agent-permission-clinic/security) shows private vulnerability reporting disabled. No verified private contact is currently published for this project. Do not post sensitive vulnerability details in public Issues; a private reporting route still needs maintainer configuration before confidential reports can be accepted. No response-time guarantee, supported-version policy or production security support is promised. The documented 0.2.0 LAB profiles describe the tested scope only.
+Use the [private reporting instructions](SECURITY.md) for security issues. The documented 0.2.0 LAB profiles describe the tested scope only.
