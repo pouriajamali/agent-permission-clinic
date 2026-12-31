@@ -117,6 +117,22 @@ class Integrated:
         if not row or sha(row[0].encode())!=row[1]:raise ValueError('missing or corrupt saved intent')
         e=json.loads(row[0]);return self.run(e['request'],e['proof'],**kwargs)
 
+    def revoke(self, *, crash_at=None):
+        """Trusted operator: stop authority, retain cross-database commitments."""
+        return self.store.revoke(crash_at=crash_at, release_held=False)
+
+    def trace(self, request_id):
+        local = self.store.trace(request_id)
+        identity = sha(request_id.encode())[:40]
+        with self.store.transaction() as db:
+            receipts = [dict(r) for r in db.execute(
+                'SELECT id,raw,sha256 FROM budget_receipts WHERE id IN (?,?,?) ORDER BY id',
+                tuple(op+'_'+identity for op in ('reserve','commit','release')))]
+        # Missing receipt is never proof of no remote effect or permission to free quota.
+        return dict(local=local, budget_receipts=receipts,
+                    budget_observation='RECORDED_RECEIPTS_ONLY' if receipts else 'UNKNOWN',
+                    recovery='operator-reconcile; no automatic execute or release')
+
     def refund(self, request_id, refund_id, amount, *, crash_at=None):
         """Trusted operator compensation; native refund first, local capacity last."""
         with self.store.transaction() as db:
@@ -136,7 +152,7 @@ class Integrated:
             db.execute('INSERT OR IGNORE INTO budget_receipts VALUES(?,?,?)',(refund_id,raw,h))
         return result
 
-    def cancel(self, request_id):
+    def cancel(self, request_id, *, crash_at=None):
         with self.store.transaction() as db:
             row=db.execute('SELECT digest FROM runs WHERE id=?',(request_id,)).fetchone()
         if not row:raise ValueError('no saved intent')
@@ -145,7 +161,12 @@ class Integrated:
         result=self.budget.apply(canonical(i).encode())
         if result['status']=='RELEASED':
             raw=result['receipt'];h=sha(raw.encode())
-            if h!=result['receiptSha256'] or json.loads(raw)['requestDigest']!=sha(canonical(i).encode()):raise ValueError('release receipt mismatch')
-            with self.store.transaction() as db:db.execute('INSERT OR IGNORE INTO budget_receipts VALUES(?,?,?)',(i['requestId'],raw,h))
+            body=json.loads(raw)
+            if h!=result['receiptSha256'] or body['requestDigest']!=sha(canonical(i).encode()) or any(body.get(k)!=i[k] for k in ('profile','version','storeId','requestId','operation','reservationId','bindingDigest','unit','scale')):raise ValueError('release receipt mismatch')
+            crash('release-observed',crash_at)
+            with self.store.transaction() as db:
+                old=db.execute('SELECT raw,sha256 FROM budget_receipts WHERE id=?',(i['requestId'],)).fetchone()
+                if old and tuple(old)!=(raw,h):raise ValueError('release receipt conflict')
+                db.execute('INSERT OR IGNORE INTO budget_receipts VALUES(?,?,?)',(i['requestId'],raw,h))
             self.store.release(request_id)
         return result

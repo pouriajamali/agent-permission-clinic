@@ -25,6 +25,21 @@ class Store:
     def __init__(self, path):
         self.path = str(path)
 
+    @staticmethod
+    def _event(db, request_id, event):
+        # Additive v1 extension, written in the state transition's transaction.
+        db.execute('CREATE TABLE IF NOT EXISTS reservation_trace (seq INTEGER PRIMARY KEY, request_id TEXT NOT NULL, event TEXT NOT NULL)')
+        db.execute('INSERT INTO reservation_trace(request_id,event) VALUES(?,?)', (request_id,event))
+
+    def trace(self, request_id):
+        with self.transaction() as db:
+            policy = self._policy(db)
+            row = db.execute('SELECT * FROM requests WHERE request_id=?', (request_id,)).fetchone()
+            exists = db.execute("SELECT 1 FROM sqlite_master WHERE name='reservation_trace'").fetchone()
+            events = [dict(r) for r in db.execute('SELECT seq,event FROM reservation_trace WHERE request_id=? ORDER BY seq', (request_id,))] if exists else []
+            return dict(request=dict(row) if row else None, active=policy.active, policy_revision=policy.revision,
+                        events=events, **self._totals(db))
+
     @contextmanager
     def transaction(self):
         connection = sqlite3.connect(self.path, timeout=15, isolation_level=None)
@@ -100,6 +115,7 @@ class Store:
                                (request["request_id"], fingerprint, json.dumps(request, sort_keys=True),
                                 request["amount"], policy.revision, worker))
                     result.update(state="HELD", fence=1, worker=worker)
+                    self._event(db, request['request_id'], 'RESERVED')
                     crash("reserve-before-commit", crash_at)
         crash("reserve-after-commit", crash_at)
         return result
@@ -115,6 +131,7 @@ class Store:
                 return dict(reason="NOT_HELD")
             fence = row["fence"] + 1
             db.execute("UPDATE requests SET worker=?,fence=? WHERE request_id=?", (worker, fence, request_id))
+            self._event(db, request_id, 'FENCE_ROTATED')
             return dict(reason="TAKEN_OVER", fence=fence, worker=worker)
 
     def execute(self, request, *, now, worker="worker-A", fence=1, crash_at=None):
@@ -147,6 +164,7 @@ class Store:
             db.execute("INSERT INTO effects VALUES (?,?)", (request["request_id"], json.dumps(receipt, sort_keys=True)))
             crash("effect-before-consume", crash_at)
             db.execute("UPDATE requests SET state='CONSUMED' WHERE request_id=?", (request["request_id"],))
+            self._event(db, request['request_id'], 'CONSUMED')
             crash("consume-before-commit", crash_at)
         crash("consume-after-commit", crash_at)
         return dict(reason="CONSUMED", receipt=receipt)
@@ -156,16 +174,26 @@ class Store:
         with self.transaction() as db:
             self._policy(db)
             changed = db.execute("UPDATE requests SET state='RELEASED' WHERE request_id=? AND state='HELD'", (request_id,)).rowcount
+            if changed:
+                self._event(db, request_id, 'RELEASED')
             crash("release-before-commit", crash_at)
         crash("release-after-commit", crash_at)
         return dict(reason="RELEASED" if changed else "NO_CHANGE")
 
-    def revoke(self, *, crash_at=None):
+    def revoke(self, *, crash_at=None, release_held=True):
         with self.transaction() as db:
             policy = self._policy(db)
+            if not policy.active:
+                return dict(reason='REVOKED')
+            if db.execute("SELECT 1 FROM sqlite_master WHERE name='runs'").fetchone():
+                release_held = False  # Integrated stores never infer cross-database release.
             revoked = replace(policy, active=False, revision=policy.revision + 1)
             db.execute("UPDATE policy SET body=? WHERE id=1", (json.dumps(policy_dict(revoked), sort_keys=True),))
-            db.execute("UPDATE requests SET state='RELEASED' WHERE state='HELD'")
+            for row in db.execute("SELECT request_id FROM requests WHERE state='HELD'").fetchall():
+                self._event(db, row[0], 'REVOKED_RELEASED' if release_held else 'REVOKED_HOLD')
+            db.execute("UPDATE requests SET fence=fence+1 WHERE state='HELD'")
+            if release_held:
+                db.execute("UPDATE requests SET state='RELEASED' WHERE state='HELD'")
             crash("revoke-before-commit", crash_at)
         crash("revoke-after-commit", crash_at)
         return dict(reason="REVOKED")

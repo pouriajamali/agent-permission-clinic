@@ -17,9 +17,27 @@ For developers testing agent/tool integrations and reviewers checking where a po
 | Two Python-only fixtures | Expected/actual reasons and mismatch counts | Shared quota, crash recovery and pinned signed-receipt verification |
 | No account, secret or package install | A rejected case can be a passing conformance test | Integrated LAB profile has separate runtime prerequisites |
 
-Current source: **0.2.0**, with the quickstart and documentation updates in this repository. The runnable demo is the offline Quickstart, not a hosted service; no GitHub Release or packaged native download is claimed. This is an educational conformance harness, not a production security certification. Independent external adoption and AI advantage are not established.
+Current source: **0.3.0**. [Download the signed source release and SHA256 sums](https://github.com/pouriajamali/agent-permission-clinic/releases/tag/v0.3.0). The runnable demos are local; integrated native runtime files are not bundled. This is an educational conformance harness, not a production security certification. Independent external adoption and AI advantage are not established.
 
 Authored and maintained by Pouria Jamali. [MIT license](LICENSE); existing dependency notices are preserved.
+
+## New: revoke a reserved request, then restart
+
+A stopped worker must not regain permission from its saved reservation. Version 0.3.0 records durable transition traces, rotates revocation fences, and retains uncertain integrated budget commitments until receipt-backed reconciliation.
+
+```sh
+python -m clinic --recovery-demo local-results/recovery --output local-results/recovery.json
+```
+
+Python 3.11+ with standard-library SQLite is enough. Expect three cases, `mismatches: 0`: both interrupted-revocation cases restart with zero tool calls; the non-revoked control consumes once and replays once. The operator retries any revoke interrupted before commit. See the [0.3 upgrade guide, diagram and exact outcomes](docs/recovery-0.3.md).
+
+```mermaid
+flowchart LR
+  A[Reserve] --> B[Worker stops]
+  B --> C[Commit revoke]
+  C --> D[Restart: tool blocked]
+  D --> E[Trace: released core or retained integrated hold]
+```
 
 ## Quickstart: two offline policy decisions
 
@@ -56,6 +74,7 @@ python -m clinic
 python -m unittest discover -s tests -p test_policy.py -v
 python -m unittest discover -s tests -p test_runner.py -v
 python -m unittest discover -s tests -p test_storage.py -v
+python -m unittest discover -s tests -p test_recovery.py -v
 python tools/build.py
 python -I dist/agent-permission-clinic.pyz
 python -I dist/agent-permission-clinic.pyz --storage-demo local-results/demo
